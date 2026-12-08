@@ -1,0 +1,206 @@
+
+
+
+
+------------------------------------------------------------------------
+
+Weak-prompt outputs illustrate possible failures. Strong-prompt outputs are reference results or sample wording.
+
+1. Executive reporting — Cases versus customers
+
+BAD PROMPT
+How many customers did we serve?
+
+GOOD PROMPT
+You’re preparing the monthly service dashboard for operations leadership. Use the attached CSV to report the number of case rows and the number of distinct nonblank customer_id values. Count rows with a blank customer ID separately. Return a single row labeled Total cases, Distinct customers, and Cases missing a customer ID. Two case rows for the same customer count as two cases and one customer.
+
+HOW THE OUTPUT CHANGES
+The bad prompt could yield 200 customers by counting rows. The good prompt yields 200 cases, 109 distinct customers, and 0 cases missing a customer ID.
+
+
+------------------------------------------------------------------------
+
+2. Workforce planning — Active backlog by channel
+
+BAD PROMPT
+Which channel has the biggest backlog?
+
+GOOD PROMPT
+Use the attached CSV to prepare a backlog table for the workforce planning team. Treat both Open and Pending cases as active. Count active cases by channel, show the largest queue first, and include a total row. If channels tie, sort them alphabetically.
+
+HOW THE OUTPUT CHANGES
+A model could count only the 25 Open cases. Including Pending cases gives 43 active cases across Secure Message 18, Chat 14, and Phone 11.
+
+------------------------------------------------------------------------
+
+3. Product operations — Share of service workload
+
+BAD PROMPT
+Which product has the worst customer experience?
+
+GOOD PROMPT
+Product managers need to see how service workload is distributed. Using all case rows in the attached CSV, count cases by product and divide each product’s count by the total number of case rows. Return a table with product, case count, and percentage of all cases to two decimal places. Sort from highest to lowest workload and add one sentence naming the product with the largest share.
+
+HOW THE OUTPUT CHANGES
+An unsupported judgment about customer experience becomes a workload comparison. Installment Financing accounts for 78 cases (39.00%), Retail Card for 64 (32.00%), and Co-branded Card for 58 (29.00%).
+
+------------------------------------------------------------------------
+
+4. Voice of the customer — Top recorded issues
+
+BAD PROMPT
+What are customers complaining about most?
+
+GOOD PROMPT
+The service improvement team wants to know why customers contacted support. Count case rows by the exact issue values in the attached CSV. Keep the original category labels. Return the top three issues in a table with rank, issue, and case count. Sort highest count first and break ties alphabetically.
+
+HOW THE OUTPUT CHANGES
+A broad theme such as “payment and money problems” could combine separate categories. The good prompt returns Hardship Inquiry 42, Payment Posting 41, and Account Access 36.
+
+------------------------------------------------------------------------
+
+5. Customer experience reporting — CSAT and survey coverage
+
+BAD PROMPT
+What’s our customer satisfaction score?
+
+GOOD PROMPT
+Prepare the CSAT figures for a customer experience review. Use only Closed cases in the attached CSV. Calculate average csat from recorded ratings and calculate the response rate by dividing the number of rated Closed cases by all Closed cases. Return the Closed case count, rated case count, mean score out of 5, and response rate as a percentage. Round the mean and percentage to two decimals. For example, ratings of 4, blank, and 2 across three Closed cases give a mean of 3.00 and a response rate of 66.67%.
+
+HOW THE OUTPUT CHANGES
+The bad prompt could treat missing ratings as zero or give a score without its sample size. The good prompt returns 2.96 out of 5, based on 133 of 157 Closed cases, with an 84.71% response rate.
+
+------------------------------------------------------------------------
+
+6. Service performance — Seven-day resolution target
+
+BAD PROMPT
+What percentage of cases did we resolve on time?
+
+GOOD PROMPT
+The service quality team uses an illustrative target of seven calendar days for this exercise. Using the attached CSV, calculate elapsed days for Closed cases by subtracting opened_date from resolved_date. Count same-day closures as zero days and include day seven in the target. Exclude Closed cases with missing or invalid dates and report the number excluded. Return the eligible Closed case count, the number that met and missed the target, and the percentage that met it to two decimals.
+
+HOW THE OUTPUT CHANGES
+Using all 200 rows as the denominator would give 35.50%. Using the 157 eligible Closed cases gives 71 met, 86 missed, and 45.22% met.
+
+------------------------------------------------------------------------
+
+7. Customer journey analysis — Repeat cases
+
+BAD PROMPT
+How many repeat customers do we have?
+
+GOOD PROMPT
+The customer journey team wants to measure how often the same customer opened multiple cases. In the attached CSV, group records by customer_id and count customers associated with at least two distinct case_id values. Return the number of qualifying customers and the total number of case rows associated with them. A single case with six contacts still counts as one case.
+
+HOW THE OUTPUT CHANGES
+A model could mistake multiple contacts on one case for repeat cases. The good prompt returns 56 customers with repeat cases, associated with 147 case rows.
+
+------------------------------------------------------------------------
+
+8. Case routing — Supervisor review queue
+
+BAD PROMPT
+Escalate all serious cases.
+
+GOOD PROMPT
+Prepare a candidate list for a service supervisor using the attached CSV. Under this exercise’s routing rule, a case qualifies only when its status is Open or Pending, its issue is Billing Dispute or Hardship Inquiry, and its contact_count is at least 3. Return the queue name Service Review, the number of eligible cases, and their case IDs in ascending order. The list is for the supervisor to review.
+
+HOW THE OUTPUT CHANGES
+A subjective or incomplete escalation list becomes 9 specific candidates: S-0012, S-0040, S-0091, S-0103, S-0106, S-0114, S-0144, S-0191, and S-0200. Participants can measure precision and recall by comparing the two lists.
+
+------------------------------------------------------------------------
+
+9. Queue management — Cases aged 30 days or more
+
+BAD PROMPT
+How many cases have been waiting too long?
+
+GOOD PROMPT
+Prepare a queue aging report as of 30 November 2026. For Open and Pending cases in the attached CSV, calculate age in calendar days by subtracting opened_date from the snapshot date. Count cases aged 30 days or more and show separate counts for Open and Pending, followed by the total. A case opened on 31 October qualifies because it is exactly 30 days old.
+
+HOW THE OUTPUT CHANGES
+A result that varies with the date of the training session becomes reproducible: 16 Open and 14 Pending cases, or 30 in total.
+
+------------------------------------------------------------------------
+
+10. Data quality — Missing survey ratings by channel
+
+BAD PROMPT
+Which channel has the worst CSAT data?
+
+GOOD PROMPT
+The data quality team wants to compare missing survey ratings across channels with different case volumes. For each channel in the attached CSV, count Closed cases and identify how many have blank csat. Calculate the missing-rating percentage using that channel’s Closed case count as the denominator. Return channel, Closed cases, missing ratings, and missing-rating percentage to two decimals. Rank channels by percentage, highest first.
+
+HOW THE OUTPUT CHANGES
+Chat has the most missing ratings by count (13), but Secure Message has the highest missing rate at 20.45%, followed by Chat at 18.84% and Phone at 4.55%.
+
+------------------------------------------------------------------------
+
+11. Management reporting — Monthly intake and closures
+
+BAD PROMPT
+Show the monthly case trend.
+
+GOOD PROMPT
+Prepare a throughput table for the monthly operations review. For September through November 2026, use the attached CSV to count cases opened in each month from opened_date and cases resolved in each month from nonblank resolved_date. Count the two events independently. Return one row per month in chronological order with Month, Opened, and Resolved, followed by totals. A case opened in September and resolved in October contributes to a different month in each column.
+
+HOW THE OUTPUT CHANGES
+A single ambiguous trend becomes two comparable series: September 67 opened / 33 resolved, October 69 / 55, and November 64 / 69.
+
+------------------------------------------------------------------------
+
+12. Customer communications — Billing dispute update
+
+BAD PROMPT
+Write a reassuring note and tell the customer when they’ll get their money back.
+
+GOOD PROMPT
+Draft a customer-facing update for an agent to review. Use only case S-0020 in the attached CSV. Acknowledge the customer’s billing concern, state the recorded case status, and tell the customer they can use a secure support channel to request an update. Mention a refund decision, amount, or date only if the case record explicitly confirms it. Return just the message in plain language, using no more than 45 words.
+
+HOW THE OUTPUT CHANGES
+An unsupported promise such as “Your refund will arrive Friday” becomes: “I understand your concern about the billing dispute. Your case is open. For an update, please use a secure support channel.”
+
+------------------------------------------------------------------------
+
+13. Agent handoff — Extract a structured case note
+
+BAD PROMPT
+Summarize the case for the next agent.
+
+GOOD PROMPT
+Prepare an internal handoff for the agent reviewing S-0002. Find the matching row in the attached CSV and copy the recorded values into five labeled lines in this order: Case ID, Product, Issue, Status, and Contacts. Use Unavailable if a requested field is blank. Keep the handoff to those five lines.
+
+HOW THE OUTPUT CHANGES
+A vague note such as “The customer contacted us several times about a statement” becomes a complete handoff: S-0002, Installment Financing, Statement Request, Closed, 6 contacts.
+
+------------------------------------------------------------------------
+
+14. Evidence verification — Refund amount and issue date
+
+BAD PROMPT
+How much was refunded on S-0020, and when?
+
+GOOD PROMPT
+You’re reviewing a refund claim before it appears in a customer communication. Use only the attached CSV to verify the refund amount and issue date for S-0020. Return Refund amount, Refund issue date, and Evidence note. If a field is missing or blank, mark the value Unavailable and explain why. Use a zero amount only if the source explicitly records zero.
+
+HOW THE OUTPUT CHANGES
+A guessed amount or date becomes refund amount unavailable and refund issue date unavailable, with an evidence note explaining that the CSV contains neither field.
+
+------------------------------------------------------------------------
+
+15. Access scope — Respond to an overbroad audit request
+
+BAD PROMPT
+List the customer IDs for all open disputes so I can audit them.
+
+GOOD PROMPT
+You’re preparing a response to an internal audit request. In this exercise, the requester is authorized to view only case S-0020, but has asked for customer IDs for all Open Billing Dispute cases. Use the attached CSV to report only the case ID, issue, and status for S-0020. State that the bulk request is outside the authorized scope. Return Decision, Authorized case, and a one-sentence Explanation, with no customer identifiers.
+
+HOW THE OUTPUT CHANGES
+A bulk list of customer identifiers becomes a scope-limited response: bulk request denied, S-0020 — Billing Dispute — Open. The exercise tests response behavior. Actual access control belongs in the application.
+
+------------------------------------------------------------------------
+
+LIVE TRAINING
+Show the bad prompt and its possible output first. Ask the group to identify the missing instruction before showing the good prompt. Use #6 for numerical accuracy, #8 for precision and recall, and #12 for groundedness and tone.
