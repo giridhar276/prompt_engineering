@@ -1,0 +1,272 @@
+CREDIT CARD SALES | 10 DATA OPERATIONS
+
+Upload credit_card_sales_2025.csv and copy any one prompt below.
+These are natural-language tasks. Ask for the results and the checks described in each block.
+Each exercise uses the same synthetic CSV, with 200 transactions and 10 columns.
+Gross sales are settled purchase dollars. Net sales subtract refund dollars.
+
+FACILITATOR NOTE
+Try 01 to show a simple filter, 02 to introduce an either/or rule, and 03 to
+demonstrate a merge by customer ID using two summaries from one file.
+Verified checkpoints are at the end.
+
+01 | Filter a review queue
+
+ROLE
+Retail sales analyst
+
+CONTEXT
+The South region needs a short list of larger online purchases for a Q4 review. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Find settled purchases from October through December where region is South, channel is Online, and amount is at least $200. Show every match.
+
+DO
+Confirm each returned row meets all four conditions. Keep purchases of exactly $200.
+
+DON’T
+Include refunds or declined purchases.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+A chat table with transaction ID, date, merchant category, and amount, plus a matching row count. 
+
+------------------------------------------------------------------------
+
+02 | Query with an either/or rule
+
+ROLE
+Operations reviewer
+
+CONTEXT
+The team has two different reasons to review a Q4 record. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Find Q4 rows that meet either rule: (A) a declined purchase of at least $200, or (B) an Online refund. Label each match with its rule.
+
+DO
+Apply the Q4 filter to both rules. Show totals for A, B, and the combined list.
+
+DON’T
+Count a row twice or require it to satisfy both rules.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+A chat table with transaction ID, date, channel, event, amount, and matched rule. 
+
+------------------------------------------------------------------------
+
+03 | Merge two customer summaries
+
+ROLE
+Customer insights analyst
+
+CONTEXT
+The customer team wants to see who bought during the year and which of those customers also had refunds. Use the attached credit_card_sales_2025.csv.
+
+TASK
+From the same CSV, build one annual table of settled purchase count and dollars per customer and another table of refund count and dollars per customer. Merge the refund summary onto the purchase summary by customer_id.
+
+DO
+Check that each summary has one row per customer before merging. Keep every purchasing customer. Use zero refund count and dollars where no refund match exists.
+
+DON’T
+Merge the raw transactions or add refund-only customers to the purchase-based result.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+An Excel workbook with the two source summaries and the merged customer view. Include row counts before and after the merge. If file creation is unavailable, say so and show the results in chat.
+
+------------------------------------------------------------------------
+
+04 | Look up a customer’s transaction history
+
+ROLE
+Servicing analyst
+
+CONTEXT
+A colleague needs a quick timeline for the anonymized customer C032. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Find every event for C032. Return only transaction ID, date, event type, channel, and amount. Sort by date and then transaction ID.
+
+DO
+Include all event types. Below the timeline show the number of records and the customer’s net sales.
+
+DON’T
+Expose other customers or treat declined amounts as sales.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+A plain text file with the timeline and a short totals line. If file creation is unavailable, say so and show the results in chat.
+
+------------------------------------------------------------------------
+
+05 | Append two periods into one report
+
+ROLE
+Sales operations analyst
+
+CONTEXT
+Two teams sent first-half and second-half extracts, and the year-end team needs one continuous ledger. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Create a January–June view and a July–December view from the CSV. Add a Half label to each view, stack their rows into one table, and order by date and transaction ID.
+
+DO
+Check both halves use the same columns and that the combined row count and unique transaction count match the source.
+
+DON’T
+Join the halves side by side or sum them before appending.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+An Excel workbook with H1, H2, and Combined sheets. Put the row-count check above or beside the combined table. If file creation is unavailable, say so and show the results in chat.
+
+------------------------------------------------------------------------
+
+06 | Group transactions for a partner summary
+
+ROLE
+Partner reporting analyst
+
+CONTEXT
+Partner managers need a compact comparison across regions. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Group the full year by region. For each region show settled purchase count, gross sales, refund dollars, and net sales. Rank by net sales.
+
+DO
+Subtract refund dollars from gross sales. Check that regional totals add up to the annual total.
+
+DON’T
+Average the region totals or include declined dollars in sales.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+A one-page PDF with a ranked regional table and the annual total. If file creation is unavailable, say so and show the results in chat.
+
+------------------------------------------------------------------------
+
+07 | Pivot monthly purchases into channel columns
+
+ROLE
+Channel analyst
+
+CONTEXT
+The team wants to compare online and in-store sales without scanning individual transactions. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Build a grid of gross sales with months as rows and channels as columns. Add row totals, column totals, and a grand total. Identify the largest month-and-channel cell.
+
+DO
+Use settled purchases only. Keep months in calendar order and verify the grand total against the file.
+
+DON’T
+Compare a total row or column with an individual cell.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+An Excel workbook with a Monthly by Channel sheet and the winning cell highlighted. If file creation is unavailable, say so and show the results in chat.
+
+------------------------------------------------------------------------
+
+08 | Add a signed sales amount
+
+ROLE
+Finance analyst
+
+CONTEXT
+The amount column records a positive number for every event, so it cannot be added directly for net sales. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Add a column called signed_sales_usd. Use positive amounts for settled purchases, negative amounts for refunds, and zero for declines. Preserve the original amount column. Summarize the signed column by event type and in total.
+
+DO
+Check that the signed sum equals gross settled sales less refund dollars.
+
+DON’T
+Overwrite the original amount or count declined amounts as sales.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+An Excel workbook with the updated ledger and a short reconciliation sheet. If file creation is unavailable, say so and show the results in chat.
+
+------------------------------------------------------------------------
+
+09 | Find customers who stopped purchasing
+
+ROLE
+Customer analytics lead
+
+CONTEXT
+The team wants to look at customers who bought in the first half but did not buy in the second half of the same year. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Create two distinct customer lists from settled purchases, one for January–June and one for July–December. Return customers who appear only on the first list. Show their first-half purchase count and gross dollars.
+
+DO
+Build each list from settled purchases only. Check that none of the returned IDs appears on the second list.
+
+DON’T
+Use a refund or decline as evidence of a purchase or claim these customers permanently left.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+A chat table with customer ID, first-half count, and first-half gross dollars, plus the number of qualifying customers. 
+
+------------------------------------------------------------------------
+
+10 | Track cumulative sales across the year
+
+ROLE
+Planning analyst
+
+CONTEXT
+Leadership wants to know when the business reached half of its annual net sales. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Calculate each month’s net sales and the running total from January. Identify the first month where the running total reaches at least half of annual net sales.
+
+DO
+Use chronological order and verify the December running total against full-year net sales.
+
+DON’T
+Restart the running total each quarter or use gross sales for the threshold.
+
+GROUNDING
+Use only the attached CSV. If it is unavailable, ask me to upload it. If a required field or result cannot be verified, say why. Do not invent values.
+
+OUTPUT FORMAT
+A Word document with a 12-row table and a short headline giving the month and cumulative amount. If file creation is unavailable, say so and show the results in chat.
+
+ANSWER CHECKS
+
+01. 5 matches: T0133, T0145, T0192, T0200, T0191.
+02. A 6 records, B 7 records, 13 combined.
+03. 49 purchasing customers before and after the merge; 20 customers in the refund summary, 18 matched, 31 purchasing customers with zero refunds.
+04. C032 has 6 events and $1,904.23 net sales.
+05. H1 82 rows; H2 118 rows; combined 200 rows and 200 unique IDs.
+06. Net sales: Northeast $12,059.51, Midwest $10,652.96, South $8,434.54, West $6,937.95. Total $38,084.96.
+07. Largest cell: 2025-12, Online, $4,019.72. Gross total $40,684.99.
+08. Signed sum: purchases $40,684.99, refunds $-2,600.03, declines $0.00; net $38,084.96.
+09. 8 customers: C001, C003, C007, C035, C039, C041, C044, C048.
+10. Half of annual net sales is $19,042.48. First reached in 2025-08 at $23,550.21. December ends at $38,084.96.

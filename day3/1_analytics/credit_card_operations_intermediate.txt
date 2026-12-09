@@ -1,0 +1,561 @@
+CREDIT CARD SALES | 20 COPY-AND-PASTE PROMPTS
+
+Upload credit_card_sales_2025.csv once. Copy one numbered block at a time.
+Each prompt uses the same synthetic file: 200 rows, 10 columns, January–December 2025.
+Gross sales = settled purchase dollars. Net sales = gross sales minus refund dollars.
+Declined purchases count as attempts only. Amounts in the CSV are positive.
+
+LIVE DEMO
+Start with 02 (find five sales), then try 09 (guess the winner),
+10 (choose a decline rate), and 19 (solve a $500 what-if).
+Output formats vary by exercise. Answer checks are at the end. Only prompt 09 asks you to reply before it runs.
+
+01 | Is the whole year in the file?
+
+ROLE
+Data quality analyst
+
+CONTEXT
+The sales team needs a reliable starting point before its meeting. Use the attached credit_card_sales_2025.csv.
+
+TASK
+You’re checking the file before a sales meeting. Tell me how many rows and columns it has, how many unique transaction IDs there are, and whether any values are missing. Show one count for each month. Confirm that those 12 counts add up to the total number of rows.
+
+DO
+Count source rows and use transaction_date to check monthly coverage.
+
+DON’T
+Count the header or alter the CSV.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the observed row count and monthly counts before giving a coverage verdict.
+
+OUTPUT FORMAT · TABLE
+Show a short file profile and the 12 monthly counts in chat. Put the reconciliation directly below the table.
+
+------------------------------------------------------------------------
+
+02 | Find five sales for the South team
+
+ROLE
+Regional sales analyst
+
+CONTEXT
+The South team wants examples it can look up in the transaction file. Use the attached credit_card_sales_2025.csv.
+
+TASK
+I’m the South sales lead. Show me the five largest Online settled purchases in my region from October through December. List the transaction ID, date, category, and amount. Tell me how many purchases matched before you picked five. If there’s a tie, show the lower transaction ID first.
+
+DO
+Count matching purchases before taking the top five.
+
+DON’T
+Include refunds, declines, or purchases outside the requested region and channel.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Keep the transaction IDs in the output so each selected record can be checked.
+
+OUTPUT FORMAT · TABLE
+Show the five requested transactions in a table in chat. Put the eligible count above it.
+
+------------------------------------------------------------------------
+
+03 | Can I just add the amount column?
+
+ROLE
+Finance reviewer
+
+CONTEXT
+The sales scorecard might be overstated because the amount column is always positive. Use the attached credit_card_sales_2025.csv.
+
+TASK
+A colleague says, “Add every amount to find net sales.” Check that claim. First show me the result of adding every amount. Then show me gross sales, refund dollars, and net sales, with one line explaining where declined purchases go. Count each event type so I can check that every row was accounted for.
+
+DO
+Show the result of the original formula alongside the corrected result.
+
+DON’T
+Add declines to sales or add refunds to net sales.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the counts by event type and the arithmetic for net sales.
+
+OUTPUT FORMAT · EXCEL
+Create sales_scorecard.xlsx with an Event Counts sheet and a Sales Check sheet. Show the original sum, gross sales, refunds, and net sales. Use formulas for the reconciliation and provide the workbook as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+04 | Did December win?
+
+ROLE
+Sales analyst
+
+CONTEXT
+A manager expects December to be the strongest month. Use the attached credit_card_sales_2025.csv.
+
+TASK
+As our sales analyst, test this claim: “December had the highest net sales.” Start with yes or no. Show monthly net sales in calendar order and point out the highest and lowest months. If you can create a chart, mark December and the winning month. For this exercise, net sales means settled purchase dollars minus refund dollars.
+
+DO
+Apply the same net sales definition to every month.
+
+DON’T
+Rank by purchase count or by gross sales.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the monthly totals you used to test the December claim.
+
+OUTPUT FORMAT · PDF
+Create december_sales_check.pdf as a one-page brief with the yes/no verdict, monthly net sales, and a line chart if charting is available. Label December and the peak. Provide the PDF as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+05 | Send two sales alerts
+
+ROLE
+Sales monitoring analyst
+
+CONTEXT
+The team has time to investigate one upswing and one downturn. Use the attached credit_card_sales_2025.csv.
+
+TASK
+You’re monitoring monthly net sales. Send one short alert for the biggest dollar increase and one for the biggest dollar decrease from the previous month. In each alert, give the month, the dollar change, and the percentage change. Show the prior month’s total so I can check the percentage. Start comparisons in February. For this exercise, net sales means settled purchase dollars minus refund dollars.
+
+DO
+Use the previous month’s net sales as the base for each percentage.
+
+DON’T
+Compare January with a month outside the file.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the current and prior month totals used for each alert.
+
+OUTPUT FORMAT · TXT
+Create monthly_sales_alerts.txt with two labeled alert blocks. Include the current and previous totals and both measures of change in each block. Provide the plain-text file as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+06 | Is the trend still rising after smoothing?
+
+ROLE
+Business intelligence analyst
+
+CONTEXT
+A manager wants to see the trend across months with uneven sales. Use the attached credit_card_sales_2025.csv.
+
+TASK
+My manager finds monthly net sales too noisy. Make a table with each month’s net sales and, from March onward, the average of that month and the previous two months. For example, March averages January, February, and March. Which month has the highest three-month average? For this exercise, net sales means settled purchase dollars minus refund dollars.
+
+DO
+Use exactly three complete calendar months for each average.
+
+DON’T
+Fill January and February with partial averages or zeros.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the three monthly totals used to check the highest rolling average.
+
+OUTPUT FORMAT · EXCEL
+Create monthly_sales_trend.xlsx with a sheet showing monthly net sales and the three-month average as a formula. Mark the peak and leave January and February without an average. Provide the workbook as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+07 | How much of the year came from Q4?
+
+ROLE
+Finance business partner
+
+CONTEXT
+The quarterly review needs to distinguish Q4’s share of the year from its growth over Q3. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Finance needs two numbers for a slide:
+• Q4’s share of full-year net sales.
+• The percentage increase or decrease in net sales from Q3 to Q4.
+Show both calculations with the dollars used in each. Add the net sales totals for all four quarters as a check. For this exercise, net sales means settled purchase dollars minus refund dollars.
+
+DO
+Use annual net sales for the share and Q3 net sales for the growth rate.
+
+DON’T
+Use the same denominator for both percentages.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the numerator and denominator for both percentages.
+
+OUTPUT FORMAT · TABLE
+Show a four-quarter table in chat, followed by the two headline figures and their calculations.
+
+------------------------------------------------------------------------
+
+08 | Where do category and channel work best together?
+
+ROLE
+Merchandising analyst
+
+CONTEXT
+The retail team wants to see which category and channel work best together. Use the attached credit_card_sales_2025.csv.
+
+TASK
+You’re preparing a grid for the retail team. Put merchant categories down the left, Online and In Store across the top, and net sales in the cells. Add row and column totals. Highlight the largest category-and-channel cell. Leave the totals out of that comparison. For this exercise, net sales means settled purchase dollars minus refund dollars.
+
+DO
+Reconcile the grid’s grand total to annual net sales.
+
+DON’T
+Pick a row or column total as the winning cell.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Check that the grid total matches annual net sales.
+
+OUTPUT FORMAT · EXCEL
+Create category_channel_sales.xlsx with a category-by-channel summary and totals. Highlight the largest interior cell and show the annual net sales check below the grid. Provide the workbook as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+09 | Guess the Q4 winner
+
+ROLE
+Workshop host
+
+CONTEXT
+The room will predict the Q4 regional winner before seeing the results. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Be my workshop host. First ask me which region I think had the highest Q4 net sales, then wait for my guess. After I answer, reveal the regional standings with net sales, settled purchase counts, and refunds. Tell me where my guess placed. Use October through December. For this exercise, net sales means settled purchase dollars minus refund dollars.
+
+DO
+Wait for my guess, then use October through December for the reveal.
+
+DON’T
+Reveal the rankings or hint at the winner before I reply.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. After I reply, show the Q4 net total behind each regional rank.
+
+OUTPUT FORMAT · TABLE
+Ask for my guess in chat. After I answer, show a regional leaderboard table and a sentence about where my guess placed.
+
+------------------------------------------------------------------------
+
+10 | Which decline rate should we use?
+
+ROLE
+Payments analyst
+
+CONTEXT
+The payments leads need to agree on a decline rate they can defend. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Two payments leads disagree. One divides declined purchases by all rows. The other divides them by purchase attempts (settled plus declined purchases). Try both methods for Online and In Store. Show each fraction, choose the method that measures the chance a purchase attempt was declined, and give the channel gap in percentage points.
+
+DO
+Give both fractions for each channel and calculate the chosen gap from unrounded rates.
+
+DON’T
+Use dollar amounts or count a refund as a purchase attempt.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Display the counts behind each decline rate.
+
+OUTPUT FORMAT · TABLE
+Show a side-by-side table in chat with both fractions and rates for each channel. Add one sentence naming the correct denominator and giving the gap.
+
+------------------------------------------------------------------------
+
+11 | Which category should we review for refunds?
+
+ROLE
+Merchant operations analyst
+
+CONTEXT
+The team can prioritize a refund review by dollars or by the share of sales refunded. Use the attached credit_card_sales_2025.csv.
+
+TASK
+Write a short note to the merchant operations lead. Name the category with the most refund dollars and the one with the highest refund dollars as a share of its gross sales. Show the numbers behind both picks. Can one category lead on one measure and another category lead on the other?
+
+DO
+Calculate each ratio using gross sales for that same category.
+
+DON’T
+Describe the dollar ratio as the share of purchases returned.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show refund and gross sales dollars behind the highest ratio.
+
+OUTPUT FORMAT · DOCX
+Create refund_review_memo.docx. Include a title, a short note to the merchant operations lead, and a table showing the figures behind both choices. Provide the Word document as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+12 | Did promotions have bigger purchases?
+
+ROLE
+Promotion analyst
+
+CONTEXT
+The promotion lead wants to know whether a typical promoted purchase was larger. Use the attached credit_card_sales_2025.csv.
+
+TASK
+The promotions lead says promoted purchases had bigger tickets. Fill these lines using settled purchases:
+Promo Yes → count ___ | average ___ | median ___
+Promo No  → count ___ | average ___ | median ___
+Give the median difference as Yes minus No. Do the average and median tell the same story? Describe what you see in the file without saying the promotion caused it.
+
+DO
+Compare averages and medians using settled purchases, with counts visible.
+
+DON’T
+Claim that the promotion caused the difference.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show how many purchases were used in both comparisons.
+
+OUTPUT FORMAT · TABLE
+Show the Yes and No groups in a two-row table in chat with counts, means, and medians. Give the median difference and interpretation below it.
+
+------------------------------------------------------------------------
+
+13 | Compare the card products in two rows
+
+ROLE
+Card product analyst
+
+CONTEXT
+The two product leads are comparing sales volume and purchase size. Use the attached credit_card_sales_2025.csv.
+
+TASK
+I need a two-row table for the card product leads. For each card type, show settled purchase count, gross sales, share of annual gross sales, and average purchase amount. Below the table, name the leader on gross sales and the leader on average purchase amount.
+
+DO
+Use gross sales from both card types for the share denominator.
+
+DON’T
+Treat purchase counts as numbers of cardholders.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the purchase count and gross sales used for each average.
+
+OUTPUT FORMAT · EXCEL
+Create card_product_comparison.xlsx with a two-row comparison sheet and a short note identifying the leaders. Keep amounts numeric and format percentages as percentages. Provide the workbook as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+14 | How many customers came back?
+
+ROLE
+Customer insights analyst
+
+CONTEXT
+The customer team wants to distinguish repeat customers from the activity they generate. Use the attached credit_card_sales_2025.csv.
+
+TASK
+You’re helping the customer team define “repeat.” First count how many customers made one, two, or three-plus settled purchases. Then answer two questions with fractions: What share of purchasing customers bought at least twice? What share of settled purchases came from those repeat customers? Explain why the two fractions count different things.
+
+DO
+Count customers once for the customer rate and count purchases for the activity rate.
+
+DON’T
+Treat refunds or declined purchases as repeat purchases.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the numerator and denominator for both repeat measures.
+
+OUTPUT FORMAT · TABLE
+Show the three customer counts in a table in chat. Below it, give the two labeled fractions with percentages and explain why their denominators differ.
+
+------------------------------------------------------------------------
+
+15 | What if we remove the largest customer?
+
+ROLE
+Portfolio analyst
+
+CONTEXT
+The portfolio lead wants to see how much one large customer affects the result. Use the attached credit_card_sales_2025.csv.
+
+TASK
+As the portfolio analyst, rank customers by total settled purchase dollars and list the top five. Show their share of annual gross sales. Then remove the highest-spending customer from the list and from annual gross sales. Recalculate the top-five share. Tell me who enters the list and how much the share changes in percentage points. Break ties by customer ID.
+
+DO
+Remove the highest-spending customer from both the ranking and the gross sales denominator.
+
+DON’T
+Rank individual transactions or keep the original denominator for the second calculation.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show gross sales denominators before and after removing the customer.
+
+OUTPUT FORMAT · EXCEL
+Create customer_concentration.xlsx with a Before and an After sheet for the two top-five lists. Put the change in share and the new entrant on the After sheet. Provide the workbook as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+16 | Find large purchases fairly
+
+ROLE
+Transaction insights analyst
+
+CONTEXT
+The same purchase amount can be unusually high in one category and routine in another. Use the attached credit_card_sales_2025.csv.
+
+TASK
+A large Apparel purchase might be an ordinary Furniture purchase. Set a separate cutoff for each category using the 90th percentile of its settled purchase amounts (use Excel PERCENTILE.INC or equivalent). Count purchases strictly above their category’s cutoff. Show the cutoff and count for each category, plus the largest flagged transaction. If a category has fewer than 10 purchases, skip it and state why.
+
+DO
+Compare amounts with their own category’s unrounded cutoff.
+
+DON’T
+Use a single cutoff for all categories or label high-ticket purchases as fraud.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show each category’s purchase count and cutoff before presenting flags.
+
+OUTPUT FORMAT · PDF
+Create high_ticket_review.pdf with category purchase counts, cutoffs, and flagged counts in a compact table. Name the largest flagged transaction under the table. Provide the PDF as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+17 | Rewrite this headline
+
+ROLE
+Slide editor
+
+CONTEXT
+A draft headline gives a number without identifying the measure. Use the attached credit_card_sales_2025.csv.
+
+TASK
+A draft slide says, “Online grew 28% in Q4.” Check it as the slide editor. Calculate Online’s share of settled purchase counts in Q1 and Q4. Show both fractions, the difference in percentage points, and the relative percentage increase. Then write a clearer headline that says which measure changed.
+
+DO
+Show the absolute change in percentage points and the relative change as a percentage.
+
+DON’T
+Use sales dollars to check a claim about purchase counts.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show both Online purchase counts and their denominators before rewriting the headline.
+
+OUTPUT FORMAT · TXT
+Create online_headline_check.txt with a short fact-check followed by a line labeled Revised headline. Provide the plain-text file as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+18 | Tell me why Q4 gross sales rose
+
+ROLE
+Finance analyst
+
+CONTEXT
+The finance lead wants to separate sales growth from changes in purchase size. Use the attached credit_card_sales_2025.csv.
+
+TASK
+The finance lead wants to know whether Q4 sold more often or whether purchases got bigger. Show the settled purchase count and average purchase amount in Q3 and Q4. Then fill these two lines and check that they add to the gross sales change:
+More purchases = (Q4 count − Q3 count) × Q3 average
+Change in purchase size = Q4 count × (Q4 average − Q3 average)
+Keep full precision until the final answer. Explain the result in one plain sentence.
+
+DO
+Keep full precision until the two effects reconcile to the actual change.
+
+DON’T
+Use net sales or assume either effect caused customer behavior.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the purchase counts and average tickets behind both effects.
+
+OUTPUT FORMAT · EXCEL
+Create q4_sales_bridge.xlsx. Show Q3 and Q4 counts, average amounts, and gross sales; use formulas for both effects and the reconciliation. Add a plain-language explanation and provide the workbook as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+19 | Work backward from a $500 target
+
+ROLE
+Planning analyst
+
+CONTEXT
+The Q4 team wants to see what refund savings would be needed to gain $500 in net sales. Use the attached credit_card_sales_2025.csv.
+
+TASK
+You’re the Q4 planning analyst. Keep gross sales fixed and show how much net sales would increase if refund dollars fell by 15%. Then work backward: what percentage cut in Q4 refund dollars would raise net sales by exactly $500? Show the starting refund dollars and the two calculations. Mark both results as hypothetical. For this exercise, net sales means settled purchase dollars minus refund dollars.
+
+DO
+Use actual Q4 refund dollars as the starting point in both calculations.
+
+DON’T
+Change gross sales or present the scenario as a forecast.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Show the actual refund dollars and label the two scenarios as hypothetical.
+
+OUTPUT FORMAT · DOCX
+Create q4_refund_scenario.docx with a short explanation and a table comparing the 15% reduction with the reduction needed for a $500 uplift. Label both scenarios hypothetical and provide the Word document as a download. If you cannot create the requested file, say so and show the contents in chat.
+
+------------------------------------------------------------------------
+
+20 | Give me a 30-second voice note
+
+ROLE
+Retail card program analyst
+
+CONTEXT
+The program lead has 30 seconds to hear the year-end results. Use the attached credit_card_sales_2025.csv.
+
+TASK
+You’re briefing the program lead. Write a short script that answers three questions: What were annual gross sales, refunds, and net sales? How did Q4 compare with Q3, and what share of annual net sales did Q4 contribute? Which category had the highest refund dollars as a share of gross sales? Add one line of math after the script so I can verify annual net sales.
+
+
+DO
+Use net dollars for the Q4 comparisons and category gross dollars for the refund ratio.
+
+DON’T
+Describe net sales as profit or treat the synthetic results as actual company performance.
+
+GROUNDING AND CHECK
+Use the attached CSV as the only source. If you cannot access or calculate from it, say so and ask me to upload it again. If a required field is missing or a rate cannot be calculated, say why. Do not invent records, values, or results. Put the net sales calculation beneath the script so the reader can verify it.
+
+OUTPUT FORMAT · TXT
+Create leadership_voice_note.txt with the 30-second script first and the net sales reconciliation below it. Provide the plain-text file as a download. If you cannot create the requested file, say so and show the contents in chat.
+ANSWER CHECKS
+Computed from the published CSV. These are checkpoints rather than full model responses.
+
+01. 200 rows, 10 columns, 200 unique IDs, 2025-01-07 to 2025-12-28, zero missing cells. Monthly rows: 2025-01 12; 2025-02 12; 2025-03 14; 2025-04 14; 2025-05 15; 2025-06 15; 2025-07 16; 2025-08 16; 2025-09 18; 2025-10 19; 2025-11 23; 2025-12 26.
+
+02. 9 qualifying. Top rows: T0145 $634.73; T0200 $427.92; T0133 $411.46; T0191 $410.18; T0192 $312.41.
+
+03. 155 settled purchases, $40,684.99 gross; 25 refunds, $2,600.03 refunded; $38,084.96 net; 20 declines. Incorrect SUM gives $49,869.55; declines contain $6,584.53 in attempted dollars.
+
+04. 2025-01 $1,784.96; 2025-02 $2,154.03; 2025-03 $1,299.00; 2025-04 $3,511.82; 2025-05 $3,483.13; 2025-06 $3,635.09; 2025-07 $2,812.15; 2025-08 $4,870.03; 2025-09 $3,008.18; 2025-10 $2,773.96; 2025-11 $4,272.99; 2025-12 $4,479.62. Peak 2025-08; low 2025-03.
+
+05. 2025-04: $2,212.82 (170.35%); 2025-09: -$1,861.85 (-38.23%).
+
+06. First value March $1,746.00; peak 2025-12 $3,842.19; December $3,842.19.
+
+07. Q1 $5,237.99; Q2 $10,630.04; Q3 $10,690.36; Q4 $11,526.57. Q4 annual share 30.27%; Q4 vs Q3 $836.21 (7.82%).
+
+08. Largest cell Furniture / In Store at $7,160.79. Channel totals: In Store $18,060.44; Online $20,024.52.
+
+09. Midwest $4,084.83; Northeast $3,621.09; South $2,797.12; West $1,023.53.
+
+10. In Store 12/83 (14.46%); Online 8/92 (8.70%); gap 5.76 pp. All-row denominators: In Store 12/96 (12.50%); Online 8/104 (7.69%).
+
+11. Apparel 14.76%; Auto 10.30%; Home Improvement 8.83%; Electronics 5.90%; Furniture 1.78%. Largest refund dollars: Auto $725.49.
+
+12. No: n=96, mean $249.59, median $240.76; Yes: n=59, mean $283.46, median $222.64. Median gap -$18.12.
+
+13. Co-branded: 65 purchases, $16,290.17 gross (40.04%), $250.62 mean; Store Card: 90 purchases, $24,394.82 gross (59.96%), $271.05 mean.
+
+14. One 7; two 12; three or more 30; repeat rate 42/49 (85.71%). Repeat customers account for 148/155 purchases (95.48%).
+
+15. C032 $2,193.64; C045 $1,979.48; C004 $1,848.40; C023 $1,814.03; C050 $1,784.18. Combined $9,619.73, 23.64% of gross. Removing C032 adds C012 ($1,731.14); updated combined sales $9,157.23, share 23.79%, change +0.15 pp.
+
+16. Apparel: $130.16, 3 flagged; Auto: $434.11, 3 flagged; Electronics: $457.15, 4 flagged; Furniture: $649.56, 3 flagged; Home Improvement: $298.89, 3 flagged. Largest flagged: T0074 at $739.86.
+
+17. Q1: 12/27 (44.44%); Q2: 18/40 (45.00%); Q3: 19/40 (47.50%); Q4: 35/48 (72.92%). Q4 minus Q1: 28.47 pp. Relative growth in Online share: 64.06%.
+
+18. Q3 40 purchases at $279.08; Q4 48 at $265.32. Volume $2,232.63, ticket -$660.32, change $1,572.31. Gross sales were $11,163.16 in Q3 and $12,735.47 in Q4.
+
+19. Gross $12,735.47 in both cases. Refunds $1,208.90 actual and $1,027.57 scenario. Net $11,526.57 actual and $11,707.91 scenario. Uplift $181.34. A $500 uplift requires a 41.36% refund-dollar reduction; feasible in the scenario, with $708.90 in remaining refunds.
+
+20. Annual gross $40,684.99, refunds $2,600.03, net $38,084.96. Q4 $11,526.57 (30.27% of year), 7.82% vs Q3. Highest refund ratio Apparel, 14.76% on $2,697.11 gross.

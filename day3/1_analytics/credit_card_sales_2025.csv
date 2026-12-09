@@ -1,0 +1,201 @@
+transaction_id,transaction_date,customer_id,region,merchant_category,channel,card_type,promo_used,event_type,amount_usd
+T0001,2025-01-07,C012,Northeast,Home Improvement,In Store,Store Card,Yes,Settled Purchase,305.25
+T0009,2025-01-07,C015,West,Electronics,Online,Co-branded,No,Refund,229.02
+T0012,2025-01-09,C014,Midwest,Home Improvement,Online,Store Card,Yes,Settled Purchase,214.14
+T0010,2025-01-11,C036,Northeast,Furniture,Online,Store Card,Yes,Declined Purchase,889.66
+T0008,2025-01-15,C018,Midwest,Electronics,Online,Store Card,No,Settled Purchase,130.02
+T0006,2025-01-16,C003,West,Apparel,In Store,Co-branded,No,Declined Purchase,52.76
+T0002,2025-01-17,C029,South,Auto,In Store,Co-branded,Yes,Settled Purchase,203.25
+T0003,2025-01-17,C024,Northeast,Apparel,In Store,Store Card,Yes,Settled Purchase,57.34
+T0011,2025-01-22,C032,Northeast,Furniture,Online,Store Card,No,Settled Purchase,443.62
+T0004,2025-01-25,C049,South,Electronics,Online,Co-branded,No,Refund,50.53
+T0007,2025-01-27,C032,Northeast,Electronics,In Store,Store Card,No,Settled Purchase,341.42
+T0005,2025-01-28,C016,Northeast,Home Improvement,In Store,Store Card,Yes,Settled Purchase,369.47
+T0016,2025-02-01,C036,Northeast,Electronics,In Store,Store Card,Yes,Refund,37.59
+T0021,2025-02-03,C044,Northeast,Electronics,In Store,Store Card,No,Settled Purchase,322.78
+T0024,2025-02-05,C050,Midwest,Apparel,Online,Store Card,No,Declined Purchase,89.90
+T0022,2025-02-06,C022,Midwest,Apparel,Online,Store Card,No,Settled Purchase,69.88
+T0019,2025-02-07,C049,South,Apparel,In Store,Co-branded,Yes,Settled Purchase,115.56
+T0014,2025-02-08,C026,Midwest,Electronics,In Store,Store Card,No,Settled Purchase,303.76
+T0017,2025-02-09,C015,West,Apparel,Online,Co-branded,Yes,Settled Purchase,26.97
+T0018,2025-02-16,C029,South,Electronics,In Store,Co-branded,No,Settled Purchase,133.59
+T0015,2025-02-22,C004,Northeast,Auto,Online,Store Card,Yes,Settled Purchase,488.64
+T0013,2025-02-26,C004,Northeast,Home Improvement,In Store,Store Card,Yes,Settled Purchase,193.43
+T0020,2025-02-26,C025,South,Home Improvement,Online,Co-branded,No,Refund,112.33
+T0023,2025-02-28,C012,Northeast,Furniture,In Store,Store Card,No,Settled Purchase,649.34
+T0030,2025-03-05,C027,West,Home Improvement,Online,Co-branded,Yes,Settled Purchase,142.15
+T0025,2025-03-07,C023,West,Auto,Online,Co-branded,No,Settled Purchase,346.19
+T0029,2025-03-07,C044,Northeast,Apparel,In Store,Store Card,No,Refund,51.19
+T0036,2025-03-07,C006,Midwest,Apparel,In Store,Store Card,No,Settled Purchase,79.59
+T0031,2025-03-08,C016,Northeast,Auto,In Store,Store Card,No,Declined Purchase,259.66
+T0038,2025-03-09,C048,Northeast,Auto,Online,Store Card,No,Settled Purchase,168.77
+T0028,2025-03-14,C044,Northeast,Apparel,Online,Store Card,No,Settled Purchase,71.58
+T0032,2025-03-20,C014,Midwest,Electronics,In Store,Store Card,Yes,Refund,91.74
+T0035,2025-03-22,C052,Northeast,Auto,Online,Store Card,No,Settled Purchase,200.07
+T0033,2025-03-23,C014,Midwest,Home Improvement,In Store,Store Card,Yes,Settled Purchase,193.30
+T0037,2025-03-25,C048,Northeast,Apparel,In Store,Store Card,Yes,Refund,43.32
+T0026,2025-03-27,C040,Northeast,Apparel,In Store,Store Card,No,Settled Purchase,57.06
+T0034,2025-03-27,C052,Northeast,Auto,Online,Store Card,No,Settled Purchase,95.73
+T0027,2025-03-28,C001,South,Home Improvement,In Store,Co-branded,No,Settled Purchase,130.81
+T0051,2025-04-02,C022,Midwest,Apparel,In Store,Store Card,No,Declined Purchase,111.05
+T0052,2025-04-02,C020,Northeast,Electronics,Online,Store Card,No,Settled Purchase,262.42
+T0043,2025-04-03,C015,West,Home Improvement,Online,Co-branded,Yes,Settled Purchase,90.51
+T0039,2025-04-05,C038,Midwest,Furniture,Online,Store Card,No,Settled Purchase,259.61
+T0040,2025-04-06,C026,Midwest,Electronics,In Store,Store Card,No,Settled Purchase,457.15
+T0050,2025-04-09,C023,West,Furniture,In Store,Co-branded,Yes,Settled Purchase,433.49
+T0042,2025-04-11,C044,Northeast,Electronics,In Store,Store Card,No,Settled Purchase,452.65
+T0047,2025-04-12,C040,Northeast,Auto,Online,Store Card,No,Settled Purchase,84.41
+T0044,2025-04-16,C023,West,Auto,Online,Co-branded,No,Settled Purchase,264.86
+T0045,2025-04-18,C020,Northeast,Electronics,Online,Store Card,No,Settled Purchase,378.96
+T0041,2025-04-23,C039,West,Electronics,Online,Co-branded,No,Settled Purchase,98.14
+T0048,2025-04-23,C007,West,Home Improvement,In Store,Co-branded,No,Settled Purchase,216.82
+T0046,2025-04-26,C039,West,Furniture,In Store,Co-branded,No,Settled Purchase,387.45
+T0049,2025-04-27,C004,Northeast,Apparel,In Store,Store Card,Yes,Settled Purchase,125.35
+T0056,2025-05-02,C026,Midwest,Apparel,In Store,Store Card,No,Settled Purchase,89.54
+T0063,2025-05-02,C021,South,Electronics,In Store,Co-branded,Yes,Settled Purchase,195.75
+T0057,2025-05-04,C033,South,Furniture,In Store,Co-branded,Yes,Settled Purchase,159.20
+T0054,2025-05-13,C051,West,Apparel,Online,Co-branded,No,Settled Purchase,133.88
+T0061,2025-05-13,C008,Northeast,Auto,In Store,Store Card,Yes,Settled Purchase,358.08
+T0055,2025-05-14,C045,South,Apparel,In Store,Co-branded,Yes,Settled Purchase,141.10
+T0058,2025-05-14,C034,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,55.36
+T0066,2025-05-15,C042,Midwest,Home Improvement,Online,Store Card,Yes,Settled Purchase,244.84
+T0067,2025-05-16,C041,South,Auto,Online,Co-branded,No,Settled Purchase,292.15
+T0062,2025-05-17,C030,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,296.17
+T0060,2025-05-18,C006,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,145.27
+T0065,2025-05-25,C039,West,Electronics,In Store,Co-branded,Yes,Settled Purchase,232.57
+T0064,2025-05-26,C027,West,Auto,Online,Co-branded,No,Settled Purchase,241.36
+T0053,2025-05-27,C041,South,Electronics,In Store,Co-branded,No,Settled Purchase,373.70
+T0059,2025-05-28,C003,West,Furniture,In Store,Co-branded,No,Settled Purchase,524.16
+T0072,2025-06-03,C006,Midwest,Furniture,In Store,Store Card,No,Settled Purchase,651.51
+T0068,2025-06-09,C034,Midwest,Home Improvement,In Store,Store Card,No,Settled Purchase,259.31
+T0081,2025-06-12,C007,West,Apparel,In Store,Co-branded,No,Settled Purchase,31.94
+T0082,2025-06-14,C033,South,Electronics,Online,Co-branded,No,Settled Purchase,164.03
+T0069,2025-06-15,C045,South,Furniture,Online,Co-branded,Yes,Settled Purchase,375.89
+T0074,2025-06-15,C032,Northeast,Furniture,In Store,Store Card,No,Settled Purchase,739.86
+T0078,2025-06-19,C011,West,Auto,In Store,Co-branded,Yes,Settled Purchase,482.92
+T0073,2025-06-20,C009,South,Furniture,Online,Co-branded,No,Refund,79.93
+T0075,2025-06-20,C048,Northeast,Furniture,In Store,Store Card,Yes,Settled Purchase,413.78
+T0070,2025-06-21,C048,Northeast,Electronics,Online,Store Card,No,Refund,222.68
+T0080,2025-06-21,C040,Northeast,Home Improvement,In Store,Store Card,No,Settled Purchase,240.17
+T0071,2025-06-23,C034,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,238.91
+T0076,2025-06-23,C030,Midwest,Apparel,In Store,Store Card,Yes,Settled Purchase,96.17
+T0077,2025-06-24,C035,West,Auto,Online,Co-branded,No,Settled Purchase,243.21
+T0079,2025-06-25,C023,West,Auto,In Store,Co-branded,No,Declined Purchase,207.58
+T0087,2025-07-01,C038,Midwest,Auto,In Store,Store Card,Yes,Refund,68.33
+T0085,2025-07-03,C005,South,Home Improvement,Online,Co-branded,Yes,Settled Purchase,222.64
+T0098,2025-07-03,C027,West,Electronics,Online,Co-branded,No,Settled Purchase,446.28
+T0091,2025-07-04,C025,South,Apparel,In Store,Co-branded,Yes,Settled Purchase,116.49
+T0093,2025-07-04,C050,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,282.57
+T0094,2025-07-05,C033,South,Auto,In Store,Co-branded,No,Settled Purchase,439.65
+T0084,2025-07-07,C030,Midwest,Electronics,Online,Store Card,No,Settled Purchase,94.05
+T0088,2025-07-07,C025,South,Auto,In Store,Co-branded,No,Settled Purchase,191.25
+T0097,2025-07-08,C024,Northeast,Home Improvement,Online,Store Card,No,Settled Purchase,201.17
+T0086,2025-07-09,C017,South,Furniture,Online,Co-branded,No,Settled Purchase,320.06
+T0083,2025-07-15,C034,Midwest,Electronics,In Store,Store Card,No,Settled Purchase,176.38
+T0089,2025-07-17,C011,West,Home Improvement,In Store,Co-branded,No,Settled Purchase,254.30
+T0090,2025-07-19,C051,West,Electronics,In Store,Co-branded,Yes,Settled Purchase,167.51
+T0095,2025-07-25,C052,Northeast,Furniture,Online,Store Card,Yes,Declined Purchase,892.06
+T0096,2025-07-25,C041,South,Apparel,In Store,Co-branded,No,Refund,31.87
+T0092,2025-07-27,C050,Midwest,Furniture,In Store,Store Card,No,Declined Purchase,365.99
+T0102,2025-08-02,C013,South,Electronics,In Store,Co-branded,No,Declined Purchase,313.22
+T0099,2025-08-04,C033,South,Auto,Online,Co-branded,No,Settled Purchase,361.39
+T0113,2025-08-05,C038,Midwest,Furniture,In Store,Store Card,No,Settled Purchase,583.21
+T0109,2025-08-11,C050,Midwest,Home Improvement,Online,Store Card,No,Declined Purchase,311.14
+T0101,2025-08-13,C040,Northeast,Auto,In Store,Store Card,No,Settled Purchase,288.51
+T0103,2025-08-15,C005,South,Electronics,In Store,Co-branded,No,Settled Purchase,405.18
+T0110,2025-08-15,C024,Northeast,Electronics,Online,Store Card,Yes,Settled Purchase,556.17
+T0111,2025-08-18,C050,Midwest,Furniture,In Store,Store Card,No,Settled Purchase,411.13
+T0105,2025-08-22,C004,Northeast,Furniture,In Store,Store Card,Yes,Settled Purchase,527.89
+T0104,2025-08-23,C050,Midwest,Apparel,Online,Store Card,No,Settled Purchase,87.66
+T0106,2025-08-25,C021,South,Auto,In Store,Co-branded,Yes,Settled Purchase,147.58
+T0108,2025-08-25,C022,Midwest,Apparel,In Store,Store Card,No,Settled Purchase,106.44
+T0100,2025-08-26,C013,South,Furniture,Online,Co-branded,No,Settled Purchase,623.18
+T0114,2025-08-26,C004,Northeast,Electronics,In Store,Store Card,No,Settled Purchase,196.69
+T0107,2025-08-27,C016,Northeast,Auto,In Store,Store Card,Yes,Settled Purchase,347.29
+T0112,2025-08-27,C042,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,227.71
+T0123,2025-09-01,C015,West,Apparel,In Store,Co-branded,Yes,Settled Purchase,116.16
+T0118,2025-09-02,C020,Northeast,Apparel,In Store,Store Card,No,Settled Purchase,56.50
+T0129,2025-09-02,C030,Midwest,Apparel,In Store,Store Card,Yes,Refund,89.14
+T0117,2025-09-03,C018,Midwest,Home Improvement,In Store,Store Card,No,Refund,82.26
+T0119,2025-09-03,C050,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,295.66
+T0124,2025-09-03,C029,South,Furniture,Online,Co-branded,No,Settled Purchase,336.34
+T0132,2025-09-04,C038,Midwest,Home Improvement,In Store,Store Card,No,Declined Purchase,243.23
+T0116,2025-09-11,C042,Midwest,Auto,In Store,Store Card,No,Settled Purchase,302.27
+T0125,2025-09-13,C026,Midwest,Apparel,Online,Store Card,Yes,Settled Purchase,116.53
+T0115,2025-09-15,C022,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,173.68
+T0122,2025-09-21,C019,West,Furniture,In Store,Co-branded,Yes,Settled Purchase,328.38
+T0127,2025-09-21,C043,West,Furniture,Online,Co-branded,No,Settled Purchase,313.70
+T0128,2025-09-21,C017,South,Furniture,Online,Co-branded,No,Settled Purchase,267.05
+T0120,2025-09-26,C015,West,Auto,Online,Co-branded,Yes,Settled Purchase,425.80
+T0131,2025-09-26,C046,Midwest,Auto,In Store,Store Card,No,Settled Purchase,257.78
+T0121,2025-09-27,C023,West,Furniture,In Store,Co-branded,No,Settled Purchase,194.69
+T0126,2025-09-27,C045,South,Home Improvement,Online,Co-branded,Yes,Settled Purchase,196.24
+T0130,2025-09-28,C016,Northeast,Auto,In Store,Store Card,No,Refund,201.20
+T0146,2025-10-01,C041,South,Apparel,In Store,Co-branded,No,Refund,15.27
+T0150,2025-10-03,C031,West,Apparel,Online,Co-branded,No,Refund,28.79
+T0134,2025-10-04,C014,Midwest,Electronics,Online,Store Card,No,Settled Purchase,209.75
+T0144,2025-10-05,C004,Northeast,Apparel,In Store,Store Card,Yes,Settled Purchase,130.16
+T0139,2025-10-06,C015,West,Apparel,Online,Co-branded,Yes,Settled Purchase,36.90
+T0138,2025-10-07,C004,Northeast,Apparel,In Store,Store Card,Yes,Settled Purchase,70.26
+T0142,2025-10-09,C032,Northeast,Auto,In Store,Store Card,No,Refund,289.41
+T0135,2025-10-13,C026,Midwest,Electronics,In Store,Store Card,No,Declined Purchase,347.65
+T0133,2025-10-14,C045,South,Electronics,Online,Co-branded,Yes,Settled Purchase,411.46
+T0145,2025-10-14,C045,South,Furniture,Online,Co-branded,Yes,Settled Purchase,634.73
+T0151,2025-10-15,C021,South,Apparel,Online,Co-branded,Yes,Settled Purchase,90.49
+T0137,2025-10-19,C002,Midwest,Electronics,Online,Store Card,No,Settled Purchase,121.49
+T0147,2025-10-20,C051,West,Apparel,Online,Co-branded,Yes,Declined Purchase,96.08
+T0148,2025-10-20,C033,South,Home Improvement,Online,Co-branded,No,Refund,175.36
+T0143,2025-10-21,C013,South,Apparel,Online,Co-branded,Yes,Settled Purchase,135.05
+T0141,2025-10-25,C010,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,262.31
+T0149,2025-10-25,C012,Northeast,Electronics,In Store,Store Card,Yes,Settled Purchase,546.84
+T0140,2025-10-26,C006,Midwest,Electronics,Online,Store Card,Yes,Settled Purchase,398.01
+T0136,2025-10-28,C002,Midwest,Electronics,In Store,Store Card,No,Settled Purchase,235.34
+T0171,2025-11-02,C022,Midwest,Home Improvement,Online,Store Card,No,Refund,126.68
+T0157,2025-11-05,C047,West,Electronics,Online,Co-branded,No,Settled Purchase,113.79
+T0152,2025-11-06,C026,Midwest,Apparel,Online,Store Card,No,Settled Purchase,83.07
+T0158,2025-11-06,C014,Midwest,Home Improvement,In Store,Store Card,Yes,Declined Purchase,151.51
+T0164,2025-11-06,C032,Northeast,Home Improvement,Online,Store Card,Yes,Settled Purchase,242.52
+T0165,2025-11-06,C051,West,Electronics,Online,Co-branded,No,Settled Purchase,154.84
+T0163,2025-11-07,C027,West,Electronics,Online,Co-branded,No,Settled Purchase,291.47
+T0167,2025-11-08,C023,West,Furniture,Online,Co-branded,Yes,Settled Purchase,574.80
+T0168,2025-11-08,C021,South,Electronics,Online,Co-branded,No,Settled Purchase,117.40
+T0153,2025-11-12,C002,Midwest,Auto,Online,Store Card,No,Refund,166.55
+T0159,2025-11-13,C051,West,Apparel,Online,Co-branded,No,Settled Purchase,28.72
+T0160,2025-11-16,C045,South,Apparel,In Store,Co-branded,Yes,Settled Purchase,71.75
+T0172,2025-11-17,C038,Midwest,Apparel,In Store,Store Card,No,Settled Purchase,36.15
+T0166,2025-11-18,C028,Northeast,Electronics,Online,Store Card,No,Settled Purchase,243.50
+T0170,2025-11-18,C012,Northeast,Electronics,In Store,Store Card,No,Settled Purchase,229.71
+T0173,2025-11-20,C050,Midwest,Furniture,Online,Store Card,Yes,Settled Purchase,707.16
+T0169,2025-11-22,C030,Midwest,Electronics,Online,Store Card,No,Settled Purchase,340.52
+T0155,2025-11-25,C044,Northeast,Electronics,Online,Store Card,Yes,Declined Purchase,311.60
+T0174,2025-11-25,C036,Northeast,Furniture,Online,Store Card,No,Settled Purchase,249.17
+T0154,2025-11-26,C014,Midwest,Electronics,Online,Store Card,No,Settled Purchase,198.50
+T0156,2025-11-27,C022,Midwest,Furniture,In Store,Store Card,Yes,Settled Purchase,516.82
+T0162,2025-11-27,C052,Northeast,Furniture,In Store,Store Card,Yes,Settled Purchase,440.07
+T0161,2025-11-28,C014,Midwest,Electronics,In Store,Store Card,Yes,Refund,73.74
+T0186,2025-12-02,C026,Midwest,Home Improvement,Online,Store Card,Yes,Settled Purchase,139.20
+T0195,2025-12-03,C045,South,Auto,In Store,Co-branded,No,Settled Purchase,148.31
+T0177,2025-12-04,C028,Northeast,Electronics,Online,Store Card,Yes,Settled Purchase,578.97
+T0188,2025-12-04,C029,South,Electronics,In Store,Co-branded,No,Settled Purchase,188.77
+T0185,2025-12-05,C018,Midwest,Auto,In Store,Store Card,No,Settled Purchase,256.11
+T0192,2025-12-06,C025,South,Electronics,Online,Co-branded,No,Settled Purchase,312.41
+T0184,2025-12-08,C030,Midwest,Furniture,In Store,Store Card,Yes,Settled Purchase,199.81
+T0176,2025-12-10,C025,South,Home Improvement,Online,Co-branded,No,Refund,46.38
+T0187,2025-12-12,C007,West,Electronics,Online,Co-branded,Yes,Declined Purchase,531.07
+T0179,2025-12-13,C051,West,Furniture,Online,Co-branded,No,Refund,148.20
+T0189,2025-12-13,C051,West,Furniture,In Store,Co-branded,No,Declined Purchase,584.02
+T0196,2025-12-14,C004,Northeast,Apparel,Online,Store Card,Yes,Settled Purchase,115.98
+T0180,2025-12-15,C024,Northeast,Furniture,Online,Store Card,No,Settled Purchase,190.05
+T0197,2025-12-17,C046,Midwest,Home Improvement,Online,Store Card,No,Settled Purchase,314.53
+T0181,2025-12-18,C024,Northeast,Apparel,Online,Store Card,No,Refund,70.02
+T0199,2025-12-19,C022,Midwest,Apparel,In Store,Store Card,Yes,Refund,68.50
+T0200,2025-12-19,C005,South,Electronics,Online,Co-branded,Yes,Settled Purchase,427.92
+T0182,2025-12-20,C032,Northeast,Electronics,Online,Store Card,Yes,Settled Purchase,426.22
+T0190,2025-12-21,C035,West,Apparel,In Store,Co-branded,No,Declined Purchase,53.68
+T0193,2025-12-23,C023,West,Home Improvement,In Store,Co-branded,Yes,Declined Purchase,335.12
+T0178,2025-12-24,C018,Midwest,Furniture,Online,Store Card,Yes,Settled Purchase,384.35
+T0183,2025-12-25,C008,Northeast,Electronics,Online,Store Card,Yes,Settled Purchase,517.07
+T0198,2025-12-27,C010,Midwest,Apparel,Online,Store Card,No,Settled Purchase,117.18
+T0175,2025-12-28,C049,South,Apparel,Online,Co-branded,No,Settled Purchase,85.66
+T0191,2025-12-28,C017,South,Auto,Online,Co-branded,No,Settled Purchase,410.18
+T0194,2025-12-28,C002,Midwest,Furniture,Online,Store Card,No,Declined Purchase,437.55

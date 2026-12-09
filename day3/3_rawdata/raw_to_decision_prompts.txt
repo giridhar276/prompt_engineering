@@ -1,0 +1,112 @@
+FROM RAW CSV TO A MANAGEMENT DECISION
+
+Upload credit_card_sales_2025.csv. Paste one prompt at a time in the same chat.
+Review the profile before approving the Q4 filter. For a different raw file,
+choose a filter that fits its fields and the management question.
+
+------------------------------------------------------------------------
+
+01 | What is in this file?
+
+ROLE
+Data analyst opening an unfamiliar CSV.
+
+CONTEXT
+I received this file without a data dictionary. I need to understand it before
+using it for reporting.
+
+TASK
+Open the CSV and report rows, columns, headers, apparent data types, date range,
+month coverage, missing values, and duplicate IDs if an ID field exists.
+Explain what one row appears to represent. For each field, give a plain-English
+description and one observed example. Summarize the event types and counts.
+Suggest two questions the observed fields can answer.
+
+DO
+Separate what you observed from what you inferred. Flag definitions that need
+confirmation. Keep the source unchanged.
+
+DON’T
+Guess what an unfamiliar code means or assume every positive amount is a sale.
+
+GROUNDING
+Use only the attached file. If it is unavailable, request it. If a check cannot
+be done, name the missing field or reason.
+
+OUTPUT FORMAT
+A short profile, a field dictionary, and a list of checks or open questions.
+
+------------------------------------------------------------------------
+
+02 | Make a usable analysis workbook
+
+ROLE
+Reporting analyst preparing a workbook another person can verify.
+
+CONTEXT
+The file contains purchase attempts and refunds. Management wants to compare
+decline rates by channel in Q4 and also see full-year sales.
+
+TASK
+Create an Excel workbook with the original data, a profile and field guide,
+a prepared ledger, a Q4 purchase-attempt view, and a management summary.
+In the prepared ledger add calendar month, gross sales, refund dollars, and
+net sales. Gross sales use settled purchases. Refund dollars use refund
+amounts. Net sales are gross less refunds. Declines contribute zero sales.
+In the Q4 view, keep October–December settled and declined purchases. Exclude
+refunds. Keep transaction IDs so each row can be traced to the source.
+Show monthly gross, refund, and net dollars for all 12 months. For the Q4
+channel view show attempts, settled purchases, declines, and decline rate.
+Divide declines by attempts within each channel.
+
+DO
+Record the filter rule and compare row counts before and after filtering.
+Check that monthly rows add to the source count and that Q4 settled dollars
+from the filtered view match Q4 gross sales from the full ledger.
+
+DON’T
+Delete source rows, silently fill missing values, or use only successful
+purchases as the decline-rate denominator.
+
+GROUNDING
+Use the CSV and confirmed definitions. If an event label is unrecognized or a
+rate has no denominator, document the issue and avoid guessing.
+
+OUTPUT FORMAT
+A downloadable Excel workbook with labeled tabs, readable headings, and
+visible checks. If workbook creation is unavailable, show the tables in chat.
+
+------------------------------------------------------------------------
+
+03 | Explain what management can do with it
+
+ROLE
+Business analyst briefing a manager who has one minute.
+
+CONTEXT
+Use the verified workbook and source data. Explain what the filtered view
+adds to the analysis and how management could use the results.
+
+TASK
+Write a one-page brief. Lead with the Q4 decline counts, denominators, rates,
+and gap in percentage points. Then show full-year net sales and compare Q4
+net sales with Q3. For each finding, state the decision or investigation it
+could inform and the additional evidence needed before taking action.
+Explain why the Q4 attempt view and the full-year ledger answer different
+questions. State the key limits of the data.
+
+DO
+Keep observations and proposed actions separate. Name the quarter, metric,
+and denominators. Call out the sample size and synthetic source.
+
+DON’T
+Claim the channel caused declines, treat net sales as profit, or infer a
+refund matched a specific sale when no original-sale reference exists.
+
+GROUNDING
+Trace each figure to a workbook tab or a calculation from the source.
+Disclose missing evidence. Do not invent reasons, values, or benchmarks.
+
+OUTPUT FORMAT
+A one-page management brief with findings, decisions they can inform, and
+questions to validate before acting.

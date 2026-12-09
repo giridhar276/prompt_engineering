@@ -1,0 +1,21 @@
+
+
+1. Is the file ready for the year-end review? Your manager is about to use the sales export in a presentation. She wants to know whether it covers all 12 months and whether any missing values or repeated transaction IDs could affect the results.
+
+
+
+
+2. Did December really win? A retail partner says December was the strongest month. The finance lead wants to check whether that claim holds when sales are measured after refunds.
+
+
+
+3. Which channel has more payment friction? The Online and In Store teams disagree about which channel has the bigger decline problem. One points to the number of declines, while the other says the teams handled different numbers of purchase attempts.
+
+
+
+4. Did promotions lead to bigger purchases? The promotions team says purchases made with a promo had a higher average amount. A colleague suspects a few large purchases may be driving the average and wants to know what a typical purchase looked like.
+
+
+
+
+5. Can fewer refunds improve Q4 net sales by $500? The planning team wants to know how much Q4 refund dollars would need to fall to increase net sales by $500, assuming gross sales stay the same.
