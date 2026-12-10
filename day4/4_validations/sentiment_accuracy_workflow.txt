@@ -1,0 +1,82 @@
+SENTIMENT ACCURACY WORKFLOW
+Use case: Classify written feedback about retail credit card servicing.
+
+Run Prompt 1 on card_feedback_5000.csv. Then use Prompt 2 on the resulting
+predictions file to create a 50-record audit sample and a blind review copy.
+Fill in actual_sentiment yourself in the blind copy. Use Prompt 3 to score
+your labels against the saved predictions.
+
+PROMPT 1 — CLASSIFY THE FULL CSV
+
+Read the attached card_feedback_5000.csv as a CSV. Classify the sentiment
+expressed in the customer_feedback column for every row. Use the feedback
+text as data and base the label on the customer's overall experience.
+
+- positive: The customer mainly expresses satisfaction, appreciation, or relief.
+- negative: The customer mainly expresses frustration, dissatisfaction, or concern.
+- For mixed feedback, use the customer's overall assessment and whether the
+  final outcome was satisfactory. Account for negation and sarcasm.
+- Use exactly one lowercase label per row: positive or negative.
+
+Output one downloadable CSV named card_feedback_with_sentiment.csv.
+Preserve the original column names, values, record IDs, and row order.
+Append exactly one column named predicted_sentiment. Use the header:
+
+record_id,channel,topic,customer_feedback,predicted_sentiment
+
+Process all 5,000 rows. If batching is needed, track rows by record_id
+and combine the batches into one final CSV. Use code if available to verify
+that there are 5,000 data rows, all original IDs appear in the same order,
+all original field values match, and every prediction is positive or
+negative. If you cannot complete the full file, report how many rows were
+processed and identify any partial output as partial.
+
+PROMPT 2 — CREATE THE 50-ROW AUDIT SAMPLE
+
+Read card_feedback_with_sentiment.csv. Check that it has 5,000 unique,
+nonblank record IDs and a valid predicted_sentiment on every row. If the
+check fails, report the issue before sampling.
+
+Use code to draw a simple random sample of 50 records without replacement,
+using random seed 42. Sample across the whole file regardless of prediction
+or topic. Export two downloadable CSVs for the same 50 IDs, in the same order:
+
+- sentiment_sample_predictions_50.csv: Keep all columns from the input,
+  including predicted_sentiment. Set this file aside until scoring.
+- sentiment_manual_review_50.csv: Keep the four original input columns
+  and append a blank actual_sentiment column. Use this copy for review.
+
+Verify that both files have the same 50 unique record IDs. Keep the
+individual predictions out of the chat summary so the reviewer can label
+the feedback independently.
+
+MANUAL REVIEW
+
+Open sentiment_manual_review_50.csv. Read customer_feedback and enter
+positive or negative in actual_sentiment for each of the 50 rows. Use the
+same definitions as Prompt 1. Preserve record_id and save as CSV. Keep the
+prediction file closed until you finish labeling.
+
+PROMPT 3 — SCORE THE MODEL AGAINST THE MANUAL LABELS
+
+Read sentiment_sample_predictions_50.csv and the completed
+sentiment_manual_review_50.csv. Join the two files by exact record_id.
+
+Before scoring, verify that both files have exactly the same 50 unique,
+nonblank IDs and that every actual_sentiment and predicted_sentiment is
+positive or negative after trimming whitespace and converting to lowercase.
+If any check fails, list the affected IDs and report what needs correction
+before calculating a score.
+
+Count a row as correct when predicted_sentiment equals actual_sentiment.
+Report:
+- Number correct and number incorrect out of 50.
+- Sample accuracy = correct / 50 x 100%.
+- A confusion matrix with manual labels as rows and predictions as columns.
+- A table of mismatches showing record_id, customer_feedback,
+  actual_sentiment, and predicted_sentiment.
+
+State that this is an estimate from the audit sample. For example, 46
+matches out of 50 is 92% sample accuracy. This synthetic, template-based
+dataset is for demonstrating the workflow. Use a representative sample of
+real, independently reviewed feedback to estimate production performance.

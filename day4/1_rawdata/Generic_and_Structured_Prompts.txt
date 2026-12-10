@@ -1,0 +1,285 @@
+PROMPT ENGINEERING WORKSHOP
+Six customer data exercises with two ways to ask the same question
+
+For each exercise, attach the same raw file in two separate chats.
+Run the generic prompt in one chat and the structured prompt in the
+other. Both generate insights directly from the raw file. Compare
+whether the structured answer makes the evidence and next step clearer.
+
+======================================================================
+1. CUSTOMER TRANSFERS
+Raw file: 01_transfer_attempts.log
+======================================================================
+
+PROMPT A — GENERIC PARAGRAPH
+
+Look at these transfer logs and tell me whether mobile customers have
+more trouble sending money than web or branch customers. Explain what
+seems to be going wrong and what the payments team should look at first.
+
+PROMPT B — STRUCTURED
+
+ROLE
+You are a payments operations analyst preparing a morning update.
+
+OBJECTIVE
+Find out whether transfers fail more often on mobile, and identify the
+recorded error that best explains any gap between mobile and web.
+
+INPUT
+The attached transfer log. Each line is an attempt. A dash in
+original_attempt identifies a first attempt.
+
+STEPS
+1. Count first attempts and failed first attempts for mobile, web, and
+   branch. Divide failures by first attempts for each channel.
+2. Compare mobile and web. For each error, divide its failure count by
+   all first attempts in that channel. Find the error with the largest
+   gap between the two channels.
+3. Recommend one area for the payments team to investigate.
+
+CHECKS
+Exclude retries from both counts. Confirm that the recorded error codes
+support the comparison. Describe errors as recorded in the file.
+
+OUTPUT
+A table with channel, first attempts, failures, and failure rate.
+Follow it with a two-sentence update citing the numbers behind your
+recommended priority.
+
+======================================================================
+2. CUSTOMER SUPPORT CONVERSATIONS
+Raw file: 02_support_conversations.txt
+======================================================================
+
+PROMPT A — GENERIC PARAGRAPH
+
+Read these customer conversations and tell me what people ask support
+about most often. If we could answer just one common question in the
+app so customers could find help themselves, what should it be?
+
+PROMPT B — STRUCTURED
+
+ROLE
+You are a customer experience analyst helping the app team reduce
+avoidable support contacts.
+
+OBJECTIVE
+Find the most common reasons people contact support and propose one
+question the app should answer.
+
+INPUT
+The attached transcript file. Each conversation starts with a header
+containing its ID. Customer and agent lines follow that header.
+
+STEPS
+1. Read the customer's opening message and assign one main reason for
+   the contact. Use an “Unclear” category if the reason is ambiguous.
+2. Rank the top three reasons by number of conversations.
+3. Choose one question the app could answer. Draft the question and
+   identify a screen where a customer would look for that answer.
+
+CHECKS
+Count conversations once, even when several messages discuss the same
+issue. Check that each example ID illustrates its stated reason.
+Avoid inventing policies, processing times, or features.
+
+OUTPUT
+A three-row table with reason, count, share of all conversations, and
+one example ID per reason. End with the proposed question, where it
+should appear, and why.
+
+======================================================================
+3. CREDIT AND DEBIT CARD AUTHORIZATIONS
+Raw file: 03_card_authorizations.jsonl
+======================================================================
+
+PROMPT A — GENERIC PARAGRAPH
+
+Look at these credit and debit card records and tell me where customers
+are most likely to see a decline. Explain which problem the card team
+should investigate first and why.
+
+PROMPT B — STRUCTURED
+
+ROLE
+You are a card payments analyst briefing the team that handles declines.
+
+OBJECTIVE
+Find where declines are most likely, where they happen most often, and
+what those two views suggest investigating first.
+
+INPUT
+The attached authorization file. Each line is one JSON record with the
+card type, entry mode, decision, and recorded reason.
+
+STEPS
+1. Group records by card type and entry mode, such as debit at an ATM
+   or credit online.
+2. Count attempts and declines in each group. Calculate declines as a
+   percentage of attempts and find the most common reason per group.
+3. Compare the group with the highest decline rate with the group with
+   the most declines. Choose a priority and say which measure you used.
+
+CHECKS
+Use the group's total attempts as its denominator. Treat a missing
+combination as having no observations. Where a group has few attempts,
+show the count so the reader can judge the rate.
+
+OUTPUT
+A table of attempts, declines, decline rate, and leading reason by
+group. End with one investigation priority supported by the numbers.
+
+======================================================================
+4. CARD DISPUTES
+Raw file: 04_dispute_snapshot.xml
+======================================================================
+
+PROMPT A — GENERIC PARAGRAPH
+
+Review this dispute file as if you were starting your shift. Tell me
+where older unresolved cases are piling up and which five cases the
+team should look at first.
+
+PROMPT B — STRUCTURED
+
+ROLE
+You are a disputes analyst preparing a review list for the morning shift.
+
+OBJECTIVE
+Show which disputes have been open the longest and give the team a
+five-case list to review.
+
+INPUT
+The attached XML case snapshot. The report date is in the root element.
+Each case has an opened date, status, reason, and disputed amount.
+
+STEPS
+1. For each open case, calculate days from its opened date to the
+   snapshot date.
+2. For cases older than 30 days, report the count and disputed USD by
+   reason. Identify the reason with the highest count.
+3. Rank all open cases by age, oldest first. Use the larger amount to
+   break age ties, then use case ID if both age and amount match.
+
+CHECKS
+Use the snapshot date for every calculation. Keep closed cases out of
+the review list. Treat 30 days as the exercise's review threshold.
+
+OUTPUT
+A backlog summary by reason and a five-case table showing case ID,
+reason, age, and disputed amount.
+
+======================================================================
+5. DIGITAL ACCOUNT OPENING
+Raw file: 05_onboarding_events.tsv
+======================================================================
+
+PROMPT A — GENERIC PARAGRAPH
+
+Look at these account-opening events and tell me where applicants most
+often stop. If the product team can investigate only one step on one
+type of device, which should it choose?
+
+PROMPT B — STRUCTURED
+
+ROLE
+You are a product analyst working on digital account opening.
+
+OBJECTIVE
+Identify which step and device account for the largest loss of
+applicants between two consecutive steps.
+
+INPUT
+The attached tab-separated event file. Each row has an application ID,
+a timestamp, a device, and a step.
+
+STEPS
+1. Rebuild the journey for each application in time order: started,
+   details submitted, identity verified, and submitted.
+2. Count each application once per step and device. Require a valid
+   preceding step before counting an application at the next step.
+3. For each transition, show the number and share of applicants who
+   did not reach the next step. Identify the largest loss by count and
+   say whether it also has the highest loss rate.
+
+CHECKS
+Repeated events must not inflate the totals. Divide the losses by the
+number of applications that reached the preceding step on that device.
+Treat a missing next step as an observed drop-off in this file.
+
+OUTPUT
+A chart-ready table comparing unique application counts and drop-off
+across Android, iOS, and desktop. End with the one step and device to
+investigate first, citing both the count and rate.
+
+======================================================================
+6. MESSY CUSTOMER CONTACT PREFERENCES
+Raw file: 06_contact_preferences_export.csv
+======================================================================
+
+PROMPT A — GENERIC PARAGRAPH
+
+Look at this messy customer export and tell me how many customers have
+said yes to contact by email, SMS, or phone. Explain which problems in
+the file might change the answer and which records need a closer look.
+
+PROMPT B — STRUCTURED
+
+ROLE
+You are a customer data analyst reviewing a contact preference export.
+
+OBJECTIVE
+Count unique customers with a reliable latest Yes preference by channel.
+Show how that compares with counting every raw Yes row.
+
+INPUT
+The attached CSV. A customer can appear more than once. The file contains
+mixed dates, duplicates, missing IDs, conflicting records, and extra
+export columns.
+
+STEPS
+1. Normalize text by trimming spaces and ignoring case. Map yes/y/true
+   to Yes and no/n/false to No. Treat everything else as Unknown.
+   Standardize email, SMS, and phone, and report blank channels separately.
+2. Count all raw Yes rows by normalized channel.
+3. Remove exact duplicate rows. Exclude rows with no customer ID.
+   Parse dates as YYYY-MM-DD or DD/MM/YYYY. Set aside any customer
+   with an invalid date.
+4. For each remaining customer, use the latest dated record. If there
+   are ties, collapse equivalent records and set aside customers whose
+   tied records disagree on normalized channel or consent. Ignore
+   export_batch, debug_tag, and unused_col when comparing preferences.
+5. Count unique customers whose latest record says Yes and has a known
+   channel. Explain what caused the biggest difference from the raw view.
+
+CHECKS
+Confirm each customer is counted at most once. Keep Unknown separate.
+Report customers set aside for invalid dates or latest-date conflicts.
+Label the unit of every count as rows or customers.
+
+OUTPUT
+A table showing raw Yes rows and clean Yes customers side by side
+for email, SMS, and phone. Show the blank-channel row count separately.
+Add an exception summary and one concrete example from the file.
+
+======================================================================
+FACILITATOR NOTES — Keep these out of the prompts during the demo.
+======================================================================
+
+Use the same raw file for both prompts. Compare whether each answer
+counts the right unit, gives evidence for its main finding, and makes
+the recommended next step clear.
+
+1. Mobile had 57 failures in 384 first attempts (14.8%), compared with
+   16 in 402 for web (4.0%). Bank timeouts explain most of the gap.
+2. Transfer status led the sample (132 of 400 conversations).
+3. Debit online led by rate (27 of 164, 16.5%). Debit ATM led by
+   number of declines (29 of 184).
+4. Missing refunds had 96 open disputes older than 30 days, the most
+   of any reason.
+5. Android lost 72 of 165 applications (43.6%) after details were
+   submitted and before identity verification.
+6. Raw Yes rows versus clean Yes customers: email 89 vs 74,
+   SMS 122 vs 90, and phone 137 vs 103. There were also 65 raw
+   Yes rows with a blank channel.

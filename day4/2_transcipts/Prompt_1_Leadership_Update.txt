@@ -1,0 +1,32 @@
+PROMPT 1 — WRITE A LEADERSHIP UPDATE
+
+ROLE
+You are helping me brief my manager on a banking project meeting.
+
+INPUT
+Read the full attached Teams or Zoom transcript. For the training
+exercise, use Debit_Card_Controls_Teams_Transcript.txt.
+
+OBJECTIVE
+Explain what happened in the meeting, what the team decided, and what
+leadership needs to know or do next.
+
+INSTRUCTIONS
+- Start with the meeting outcome and its impact on customers or rollout.
+- Pull out the two or three facts that explain the outcome. If the group
+  corrected a figure later in the call, use the corrected figure.
+- Separate confirmed decisions from proposals and unresolved questions.
+- Include the next milestones with their owners and due dates. Label
+  missing details as “not assigned” or “not stated.”
+- State any specific leadership ask and its decision deadline. If the
+  meeting contained no explicit request, say so.
+
+OUTPUT
+Write a forwardable update of up to 250 words with these sections:
+Bottom line, Why it matters, Decisions and open items, Next milestones,
+and Leadership ask. Then write a 30-second spoken version for my manager.
+
+CHECKS
+Use the transcript as the source. Check the final decision against the
+end-of-call readback when available. Keep relevant timestamps for key
+decisions or disputed facts. Omit customer identifiers and card details.

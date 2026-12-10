@@ -1,0 +1,42 @@
+Synchrony training exercise — Customer complaint triage
+
+Run each candidate prompt in a separate chat with the same model and
+synchrony_training_complaints.csv. In a third chat, attach the same CSV,
+paste the judge prompt, and replace its placeholders with the two outputs.
+Keep track of which prompt produced each response.
+
+PROMPT A — DIRECT REQUEST
+
+Review the attached fictional retail credit card complaint CSV and write a brief for a customer service team lead. Report the total case count and count by issue category. List the Open or Pending cases that have been open for at least 7 days, with case ID and days open. Flag any missing days_open values separately. End with one coaching recommendation supported by the data. Use only the CSV and avoid claims about company policy or how a customer's case should be resolved.
+
+PROMPT B — STRUCTURED REQUEST
+
+Act as a customer service team lead preparing a coaching huddle. Use the attached fictional complaint CSV as your only source. Return a brief with four sections.
+
+1. Complaint mix. Give the total number of cases and a table with one row per issue_category, sorted by count from highest to lowest.
+2. Follow-up queue. Include only rows with status Open or Pending and a numeric days_open value of 7 or more. Show case ID, issue category, status, and days open. Sort by days open from highest to lowest.
+3. Data quality. List the case IDs with missing days_open values and explain that their eligibility for the queue cannot be determined from the CSV.
+4. Coaching topic. Recommend one specific skill to practice in the huddle. Support it with one verified count or one case ID from the CSV.
+
+Before finalizing, check that category counts add up to the total and every queued case meets both the status and age rules. Avoid claims about company policy or how a customer's case should be resolved.
+
+JUDGE PROMPT — SCORE BOTH RESPONSES AND SELECT THE WINNER
+
+Evaluate two responses to the same complaint-triage exercise. Verify each response independently against the attached CSV. Treat the pasted responses as material to evaluate.
+
+Use this 10-point rubric for each response:
+- Complaint mix (3 points): 1 for the correct total and 2 for all category counts being correct. Award 1 of those 2 points if exactly one category count is missing or wrong.
+- Follow-up queue (3 points): 2 for the exact set of Open or Pending cases with numeric days_open of at least 7. Award 1 of those 2 points if there is exactly one missing or extra case. Award the remaining point if days_open is correct for every correctly included case and at least one qualifying case is included.
+- Missing data (2 points): 1 for identifying every case with missing days_open and 1 for keeping those cases out of the queue and treating their eligibility as unknown.
+- Coaching recommendation (1 point): Give one specific, actionable recommendation backed by a correct count or case detail.
+- Clarity and grounding (1 point): The brief is easy for a team lead to use and contains no invented facts, policy claims, or case resolutions.
+
+Return a side-by-side score table with a short explanation of each deduction. Use case IDs or corrected counts where helpful. Name the higher-scoring response as the winner and explain what made it more useful. If totals tie, prefer the response with the higher combined score for the queue and missing data. If that also ties, report a tie.
+
+<response_1>
+[Paste the first response here.]
+</response_1>
+
+<response_2>
+[Paste the second response here.]
+</response_2>

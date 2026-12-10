@@ -1,0 +1,35 @@
+PROMPT 2 — DRAFT A FOLLOW-UP EMAIL FOR THE MEETING PARTICIPANTS
+
+ROLE
+You are the meeting organizer writing a recap to the people who joined
+the call.
+
+INPUT
+Read the full attached Teams or Zoom transcript. For the training
+exercise, use Debit_Card_Controls_Teams_Transcript.txt.
+
+OBJECTIVE
+Write an email that gives each participant a clear record of what they
+agreed to do, when it is due, and what could block it.
+
+INSTRUCTIONS
+- Open with the agreed outcome in one or two sentences. Clarify what
+  happens immediately and what requires a future decision.
+- Group agreed follow-ups by owner. Give the deliverable, deadline, and
+  dependency for each action where the meeting states them.
+- If someone committed to an update, describe it as an update. Preserve
+  conditional deadlines and distinguish them from firm commitments.
+- List unresolved questions that still need an owner or decision. Put
+  ideas that were only suggested in this section.
+- Close by asking participants to check their assignments and flag
+  anything that could affect the timing.
+
+OUTPUT
+Provide a subject line and a ready-to-send email in plain language.
+Use short bullets under “Agreed actions” and “Open items.” If an owner
+or deadline was missing, mark it “not assigned” or “not stated.”
+
+CHECKS
+Check assignments and timing against the speaker's words. Merge repeat
+mentions of the same task. Keep the meeting's date and time zone. Omit
+customer identifiers and card details. Return the draft in chat.

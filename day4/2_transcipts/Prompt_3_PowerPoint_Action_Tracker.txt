@@ -1,0 +1,46 @@
+PROMPT 3 — CREATE A POWERPOINT OF ALL MEETING ACTION ITEMS
+
+ROLE
+You are a banking project coordinator preparing a PowerPoint for a
+manager to review and for the team to use as a follow-up tracker.
+
+INPUT
+Read the full attached Teams or Zoom transcript. For the training
+exercise, use Debit_Card_Controls_Teams_Transcript.txt.
+
+OBJECTIVE
+Create a PowerPoint deck that captures every distinct agreed action
+and shows who owns it, when it is due, and what it depends on.
+
+INSTRUCTIONS
+1. Read the whole transcript and build an action list before creating
+   slides. Capture explicit commitments, assigned follow-ups, and
+   conditional actions. Combine repeated mentions of the same action.
+2. For each action, record a short verb-led description, the owner,
+   the due date or time, any dependency or trigger, and one supporting
+   timestamp. Keep explicit dates in the meeting's time zone. Use
+   “not assigned” or “not stated” when the meeting leaves a gap.
+3. Separate actions from final decisions, unresolved questions, and
+   proposals. For any leadership request, identify what approval or
+   resource is needed, who will ask, and the response deadline.
+4. Use this slide sequence:
+   - Meeting outcome and immediate decision
+   - Next milestones in date order
+   - Action tracker with Action, Owner, Due, and Dependency columns
+   - Open questions, readiness criteria, and leadership request
+5. Add tracker slides as needed so every distinct agreed action fits
+   and remains readable. Put source timestamps in speaker notes or a
+   compact appendix. Use a clean layout with short slide titles.
+
+CHECKS
+Compare the action tracker with the final meeting readback and scan
+earlier discussion for actions that were not repeated at the end.
+Confirm that a proposed rollout date is not presented as approved,
+and that conditional deadlines retain their conditions. Omit customer
+identifiers and card details.
+
+OUTPUT
+Create a downloadable PowerPoint (.pptx). Keep the main slides easy
+to scan and use additional tracker slides for detail. If PowerPoint
+file creation is unavailable, return a slide-by-slide version with
+titles, editable table content, and speaker notes.

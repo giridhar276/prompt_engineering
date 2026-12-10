@@ -1,0 +1,1600 @@
+=== CN00000 | 2025-04-01 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00001 | 2025-04-02 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00002 | 2025-04-03 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00003 | 2025-04-04 | chat ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: OK, I'll check later.
+=== CN00004 | 2025-04-05 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00005 | 2025-04-06 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00006 | 2025-04-07 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00007 | 2025-04-08 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00008 | 2025-04-09 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00009 | 2025-04-10 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00010 | 2025-04-11 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00011 | 2025-04-12 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00012 | 2025-04-13 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00013 | 2025-04-14 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00014 | 2025-04-15 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00015 | 2025-04-16 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00016 | 2025-04-17 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00017 | 2025-04-18 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00018 | 2025-04-19 | chat ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00019 | 2025-04-20 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00020 | 2025-04-21 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00021 | 2025-04-22 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00022 | 2025-04-23 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00023 | 2025-04-24 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: OK, I'll check later.
+=== CN00024 | 2025-04-25 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00025 | 2025-04-26 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00026 | 2025-04-27 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00027 | 2025-04-28 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00028 | 2025-04-29 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00029 | 2025-04-30 | chat ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00030 | 2025-04-01 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00031 | 2025-04-02 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00032 | 2025-04-03 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00033 | 2025-04-04 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00034 | 2025-04-05 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00035 | 2025-04-06 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00036 | 2025-04-07 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00037 | 2025-04-08 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00038 | 2025-04-09 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00039 | 2025-04-10 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00040 | 2025-04-11 | chat ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00041 | 2025-04-12 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00042 | 2025-04-13 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: OK, I'll check later.
+=== CN00043 | 2025-04-14 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00044 | 2025-04-15 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00045 | 2025-04-16 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00046 | 2025-04-17 | secure_message ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00047 | 2025-04-18 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00048 | 2025-04-19 | secure_message ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00049 | 2025-04-20 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00050 | 2025-04-21 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00051 | 2025-04-22 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00052 | 2025-04-23 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00053 | 2025-04-24 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00054 | 2025-04-25 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: OK, I'll check later.
+=== CN00055 | 2025-04-26 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00056 | 2025-04-27 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00057 | 2025-04-28 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00058 | 2025-04-29 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00059 | 2025-04-30 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00060 | 2025-04-01 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00061 | 2025-04-02 | chat ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00062 | 2025-04-03 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: OK, I'll check later.
+=== CN00063 | 2025-04-04 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00064 | 2025-04-05 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00065 | 2025-04-06 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00066 | 2025-04-07 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00067 | 2025-04-08 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00068 | 2025-04-09 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00069 | 2025-04-10 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00070 | 2025-04-11 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00071 | 2025-04-12 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00072 | 2025-04-13 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00073 | 2025-04-14 | chat ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00074 | 2025-04-15 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00075 | 2025-04-16 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00076 | 2025-04-17 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00077 | 2025-04-18 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00078 | 2025-04-19 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00079 | 2025-04-20 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00080 | 2025-04-21 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00081 | 2025-04-22 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00082 | 2025-04-23 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00083 | 2025-04-24 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: OK, I'll check later.
+=== CN00084 | 2025-04-25 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00085 | 2025-04-26 | chat ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00086 | 2025-04-27 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00087 | 2025-04-28 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00088 | 2025-04-29 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00089 | 2025-04-30 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00090 | 2025-04-01 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00091 | 2025-04-02 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: OK, I'll check later.
+=== CN00092 | 2025-04-03 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: OK, I'll check later.
+=== CN00093 | 2025-04-04 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00094 | 2025-04-05 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00095 | 2025-04-06 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00096 | 2025-04-07 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00097 | 2025-04-08 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00098 | 2025-04-09 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00099 | 2025-04-10 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00100 | 2025-04-11 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00101 | 2025-04-12 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00102 | 2025-04-13 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00103 | 2025-04-14 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00104 | 2025-04-15 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00105 | 2025-04-16 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00106 | 2025-04-17 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00107 | 2025-04-18 | secure_message ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00108 | 2025-04-19 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00109 | 2025-04-20 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00110 | 2025-04-21 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00111 | 2025-04-22 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00112 | 2025-04-23 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00113 | 2025-04-24 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00114 | 2025-04-25 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00115 | 2025-04-26 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00116 | 2025-04-27 | secure_message ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00117 | 2025-04-28 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00118 | 2025-04-29 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: OK, I'll check later.
+=== CN00119 | 2025-04-30 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00120 | 2025-04-01 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00121 | 2025-04-02 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00122 | 2025-04-03 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00123 | 2025-04-04 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00124 | 2025-04-05 | chat ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00125 | 2025-04-06 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00126 | 2025-04-07 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00127 | 2025-04-08 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00128 | 2025-04-09 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00129 | 2025-04-10 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00130 | 2025-04-11 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00131 | 2025-04-12 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00132 | 2025-04-13 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00133 | 2025-04-14 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00134 | 2025-04-15 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00135 | 2025-04-16 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00136 | 2025-04-17 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00137 | 2025-04-18 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00138 | 2025-04-19 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00139 | 2025-04-20 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00140 | 2025-04-21 | secure_message ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00141 | 2025-04-22 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00142 | 2025-04-23 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00143 | 2025-04-24 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00144 | 2025-04-25 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00145 | 2025-04-26 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00146 | 2025-04-27 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00147 | 2025-04-28 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00148 | 2025-04-29 | secure_message ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00149 | 2025-04-30 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00150 | 2025-04-01 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00151 | 2025-04-02 | chat ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00152 | 2025-04-03 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00153 | 2025-04-04 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00154 | 2025-04-05 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00155 | 2025-04-06 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00156 | 2025-04-07 | secure_message ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00157 | 2025-04-08 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00158 | 2025-04-09 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00159 | 2025-04-10 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00160 | 2025-04-11 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00161 | 2025-04-12 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00162 | 2025-04-13 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00163 | 2025-04-14 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00164 | 2025-04-15 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00165 | 2025-04-16 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00166 | 2025-04-17 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00167 | 2025-04-18 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00168 | 2025-04-19 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00169 | 2025-04-20 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00170 | 2025-04-21 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00171 | 2025-04-22 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00172 | 2025-04-23 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00173 | 2025-04-24 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00174 | 2025-04-25 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00175 | 2025-04-26 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00176 | 2025-04-27 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00177 | 2025-04-28 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00178 | 2025-04-29 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00179 | 2025-04-30 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00180 | 2025-04-01 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00181 | 2025-04-02 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00182 | 2025-04-03 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00183 | 2025-04-04 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00184 | 2025-04-05 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00185 | 2025-04-06 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00186 | 2025-04-07 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00187 | 2025-04-08 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00188 | 2025-04-09 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00189 | 2025-04-10 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00190 | 2025-04-11 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00191 | 2025-04-12 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00192 | 2025-04-13 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: OK, I'll check later.
+=== CN00193 | 2025-04-14 | chat ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00194 | 2025-04-15 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00195 | 2025-04-16 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00196 | 2025-04-17 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00197 | 2025-04-18 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00198 | 2025-04-19 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00199 | 2025-04-20 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00200 | 2025-04-21 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00201 | 2025-04-22 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: OK, I'll check later.
+=== CN00202 | 2025-04-23 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00203 | 2025-04-24 | chat ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: OK, I'll check later.
+=== CN00204 | 2025-04-25 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00205 | 2025-04-26 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: OK, I'll check later.
+=== CN00206 | 2025-04-27 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00207 | 2025-04-28 | chat ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: OK, I'll check later.
+=== CN00208 | 2025-04-29 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00209 | 2025-04-30 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00210 | 2025-04-01 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00211 | 2025-04-02 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: OK, I'll check later.
+=== CN00212 | 2025-04-03 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00213 | 2025-04-04 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00214 | 2025-04-05 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00215 | 2025-04-06 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00216 | 2025-04-07 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: OK, I'll check later.
+=== CN00217 | 2025-04-08 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00218 | 2025-04-09 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00219 | 2025-04-10 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00220 | 2025-04-11 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00221 | 2025-04-12 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00222 | 2025-04-13 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00223 | 2025-04-14 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00224 | 2025-04-15 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00225 | 2025-04-16 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00226 | 2025-04-17 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00227 | 2025-04-18 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00228 | 2025-04-19 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00229 | 2025-04-20 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00230 | 2025-04-21 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00231 | 2025-04-22 | secure_message ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: OK, I'll check later.
+=== CN00232 | 2025-04-23 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00233 | 2025-04-24 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00234 | 2025-04-25 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00235 | 2025-04-26 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00236 | 2025-04-27 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00237 | 2025-04-28 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00238 | 2025-04-29 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00239 | 2025-04-30 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00240 | 2025-04-01 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00241 | 2025-04-02 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00242 | 2025-04-03 | secure_message ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00243 | 2025-04-04 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00244 | 2025-04-05 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00245 | 2025-04-06 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00246 | 2025-04-07 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00247 | 2025-04-08 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00248 | 2025-04-09 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00249 | 2025-04-10 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00250 | 2025-04-11 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00251 | 2025-04-12 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00252 | 2025-04-13 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00253 | 2025-04-14 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00254 | 2025-04-15 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00255 | 2025-04-16 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00256 | 2025-04-17 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00257 | 2025-04-18 | chat ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00258 | 2025-04-19 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00259 | 2025-04-20 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00260 | 2025-04-21 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00261 | 2025-04-22 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: OK, I'll check later.
+=== CN00262 | 2025-04-23 | chat ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00263 | 2025-04-24 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00264 | 2025-04-25 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00265 | 2025-04-26 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00266 | 2025-04-27 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00267 | 2025-04-28 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00268 | 2025-04-29 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00269 | 2025-04-30 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00270 | 2025-04-01 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00271 | 2025-04-02 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00272 | 2025-04-03 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00273 | 2025-04-04 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00274 | 2025-04-05 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00275 | 2025-04-06 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00276 | 2025-04-07 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00277 | 2025-04-08 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00278 | 2025-04-09 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00279 | 2025-04-10 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00280 | 2025-04-11 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00281 | 2025-04-12 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00282 | 2025-04-13 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00283 | 2025-04-14 | chat ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00284 | 2025-04-15 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00285 | 2025-04-16 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00286 | 2025-04-17 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00287 | 2025-04-18 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00288 | 2025-04-19 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00289 | 2025-04-20 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00290 | 2025-04-21 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00291 | 2025-04-22 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00292 | 2025-04-23 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00293 | 2025-04-24 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00294 | 2025-04-25 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00295 | 2025-04-26 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00296 | 2025-04-27 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00297 | 2025-04-28 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00298 | 2025-04-29 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00299 | 2025-04-30 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00300 | 2025-04-01 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00301 | 2025-04-02 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00302 | 2025-04-03 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00303 | 2025-04-04 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00304 | 2025-04-05 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00305 | 2025-04-06 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00306 | 2025-04-07 | secure_message ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00307 | 2025-04-08 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00308 | 2025-04-09 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00309 | 2025-04-10 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00310 | 2025-04-11 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00311 | 2025-04-12 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00312 | 2025-04-13 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00313 | 2025-04-14 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00314 | 2025-04-15 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00315 | 2025-04-16 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00316 | 2025-04-17 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00317 | 2025-04-18 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00318 | 2025-04-19 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00319 | 2025-04-20 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00320 | 2025-04-21 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00321 | 2025-04-22 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00322 | 2025-04-23 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: OK, I'll check later.
+=== CN00323 | 2025-04-24 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00324 | 2025-04-25 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00325 | 2025-04-26 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00326 | 2025-04-27 | secure_message ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00327 | 2025-04-28 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00328 | 2025-04-29 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00329 | 2025-04-30 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00330 | 2025-04-01 | chat ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00331 | 2025-04-02 | secure_message ===
+Customer: The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00332 | 2025-04-03 | secure_message ===
+Customer: Hi, The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00333 | 2025-04-04 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00334 | 2025-04-05 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00335 | 2025-04-06 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00336 | 2025-04-07 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00337 | 2025-04-08 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: OK, I'll check later.
+=== CN00338 | 2025-04-09 | chat ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00339 | 2025-04-10 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00340 | 2025-04-11 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00341 | 2025-04-12 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00342 | 2025-04-13 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00343 | 2025-04-14 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00344 | 2025-04-15 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00345 | 2025-04-16 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00346 | 2025-04-17 | secure_message ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00347 | 2025-04-18 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00348 | 2025-04-19 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00349 | 2025-04-20 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00350 | 2025-04-21 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: OK, I'll check later.
+=== CN00351 | 2025-04-22 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00352 | 2025-04-23 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00353 | 2025-04-24 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00354 | 2025-04-25 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00355 | 2025-04-26 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00356 | 2025-04-27 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00357 | 2025-04-28 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00358 | 2025-04-29 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00359 | 2025-04-30 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00360 | 2025-04-01 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00361 | 2025-04-02 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00362 | 2025-04-03 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00363 | 2025-04-04 | secure_message ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00364 | 2025-04-05 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00365 | 2025-04-06 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00366 | 2025-04-07 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00367 | 2025-04-08 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00368 | 2025-04-09 | chat ===
+Customer: Can you help? I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00369 | 2025-04-10 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00370 | 2025-04-11 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00371 | 2025-04-12 | chat ===
+Customer: Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00372 | 2025-04-13 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00373 | 2025-04-14 | secure_message ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00374 | 2025-04-15 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00375 | 2025-04-16 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00376 | 2025-04-17 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00377 | 2025-04-18 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00378 | 2025-04-19 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00379 | 2025-04-20 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00380 | 2025-04-21 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00381 | 2025-04-22 | secure_message ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: OK, I'll check later.
+=== CN00382 | 2025-04-23 | chat ===
+Customer: Hi, I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: Found it. Thank you.
+=== CN00383 | 2025-04-24 | secure_message ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00384 | 2025-04-25 | secure_message ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00385 | 2025-04-26 | chat ===
+Customer: Can you help? The verification code never arrives on my phone.
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00386 | 2025-04-27 | chat ===
+Customer: Hi, My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00387 | 2025-04-28 | chat ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00388 | 2025-04-29 | chat ===
+Customer: My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00389 | 2025-04-30 | secure_message ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00390 | 2025-04-01 | chat ===
+Customer: Can you help? My new card was declined at the grocery store.
+Agent: Please check whether the card is active in the app.
+Customer: I activated it and the purchase worked.
+=== CN00391 | 2025-04-02 | secure_message ===
+Customer: Hi, Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00392 | 2025-04-03 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00393 | 2025-04-04 | chat ===
+Customer: The verification code never arrives on my phone.
+Agent: I can escalate this to our account access team.
+Customer: I still can't sign in.
+=== CN00394 | 2025-04-05 | chat ===
+Customer: I need last month's statement for my records.
+Agent: Open Documents and choose the month you need.
+Customer: OK, I'll check later.
+=== CN00395 | 2025-04-06 | secure_message ===
+Customer: Can you help? Why is there a monthly fee on my account?
+Agent: I can explain the fee and how the waiver works.
+Customer: That answers my question.
+=== CN00396 | 2025-04-07 | chat ===
+Customer: My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00397 | 2025-04-08 | secure_message ===
+Customer: Can you help? My transfer still says pending. Has it arrived?
+Agent: I checked the case and applied the fix.
+Customer: I can confirm it is working now.
+=== CN00398 | 2025-04-09 | secure_message ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.
+=== CN00399 | 2025-04-10 | chat ===
+Customer: Hi, My transfer still says pending. Has it arrived?
+Agent: I can open a trace with the receiving bank.
+Customer: Please send me an update when you hear back.

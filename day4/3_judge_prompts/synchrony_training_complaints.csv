@@ -1,0 +1,13 @@
+case_id,channel,issue_category,status,days_open,customer_summary
+SYN-001,Phone,Payment posting,Open,12,Customer says a payment made through the app is missing from the account.
+SYN-002,Chat,Promotional financing,Open,8,Customer expected the purchase to remain interest free and asks why interest appeared.
+SYN-003,Email,Payment posting,Resolved,4,Customer asked when a scheduled payment would appear in the account.
+SYN-004,Phone,Account access,Open,3,Customer reports being locked out after resetting their password.
+SYN-005,Chat,Payment posting,Pending,7,Customer reports a bank debit that has not appeared in the card account.
+SYN-006,Phone,Unrecognized charge,Open,2,Customer reports a purchase they do not recognize.
+SYN-007,Email,Promotional financing,Resolved,11,Customer asked where to find the promotion end date.
+SYN-008,Chat,Fees,Resolved,2,Customer asked why a late fee appeared on the statement.
+SYN-009,Email,Payment posting,Open,15,Customer reports that an online payment still shows as pending.
+SYN-010,Phone,Unrecognized charge,Pending,5,Customer reports a second purchase from a merchant they do not recognize.
+SYN-011,Chat,Account access,Resolved,6,Customer could not receive a sign-in code.
+SYN-012,Email,Promotional financing,Pending,,Customer asks whether a recent purchase qualified for a financing offer.
