@@ -1,0 +1,56 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 12 OF 12
+POWER AUTOMATE  /  Review a merchant settlement exception pack
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. In a private test SharePoint site create a blank list called SettlementReviewLab. Use the field definitions below. Do not connect payment systems.
+B. Go to make.powerautomate.com → Create. Use description-based design if available, or Automated cloud flow → SharePoint “When an item is created”. Select the test site and list.
+C. Add conditions for Pending status, a complete pack and a nonblank evidence reference. Route incomplete packs to Needs information, then stop. For eligible items update status to In review before requesting approval.
+D. Add Start and wait for an approval → Approve/Reject – First to respond. Assign only your test account. Map Title, EvidenceRef and link to item. This sends a real test notification.
+E. Branch on Outcome. Use Update item with the original trigger ID and Title. Approve → Reviewed. Reject → Returned. For other results stop for manual review. Add a separate failure branch using Configure run after for failure or timeout. Test it before relying on it.
+F. Save → Test → Manually. Create each item separately after enabling the flow. Respond in Approvals. Verify list status and run history. Disable after testing. If access is missing, simulate each route on paper.
+
+====================== BEGIN SOURCE ======================
+Merchant settlement controls team | Design brief
+The daily card settlement reconciliation can produce exception packs. A reviewer checks whether the investigation notes are sufficient for the next control meeting. This workflow records a document review only. It must never move money, release a settlement, clear an exception or change a customer account.
+SharePoint list: SettlementReviewLab
+ID = system-generated. Title = batch reference. EvidenceRef = single line of text, optional. PackComplete = Yes/No, default No. ReviewStatus = single line of text, default Pending. ReviewerNote = optional text.
+An eligible pack is Pending with PackComplete Yes and EvidenceRef populated. Incomplete submissions go to Needs information without an approval. Non-Pending items should be skipped. Each review must update the same list item. On failure or timeout flag Manual review. Never infer approval from silence. Use your own test account only.
+
+Practice submissions | Create after the flow is active
+Title           EvidenceRef   PackComplete   ReviewStatus   Test response
+ACQ-1211-A      EV-103        Yes            Pending        Approve
+ACQ-1211-B      EV-104        Yes            Pending        Reject
+ACQ-1211-C      [leave blank] Yes            Pending        None
+ACQ-1211-D      EV-106        No             Pending        None
+ACQ-1211-E      EV-107        Yes            Reviewed       None
+ACQ-1211-F      EV-108        Yes            Pending        No response
+Never type the bracketed placeholder in the blank field. Model timeout as a tabletop exercise unless a test timeout is configured.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. DESIGN
+Translate this settlement review brief into a decision table. Identify the trigger, eligibility conditions, human decision, state changes and exception routes. Keep review separate from payment authorization.
+
+2. BUILD IN POWER AUTOMATE
+Create a SharePoint flow for SettlementReviewLab when an item is created. Skip non-Pending records. If PackComplete is false or EvidenceRef is empty update the same item to Needs information and stop. Otherwise set In review, request approval from my test account and wait. Map explicit Approve to Reviewed and Reject to Returned. Route failure or timeout to Manual review. Preserve trigger ID and Title. No payment actions.
+
+3. VERIFY
+Walk me through each generated step and dynamic field. Identify any missing timeout handling, hardcoded item IDs, duplicate notifications or actions outside the test list. Do not run or modify the flow.
+
+4. TESTING
+Create a test matrix for all six items. Show expected status, whether an approval should be generated and what evidence to check in run history.
+
+5. FOLLOW-UP
+Draft a one-line internal reminder for an In review pack. Suggest how a separate scheduled check could avoid repeated reminders after a decision. Do not send or enable anything.
+
+6. DEBRIEF
+Explain why updating an existing Needs information item will not retrigger a creation-only flow. Propose a controlled resubmission design with duplicate prevention.

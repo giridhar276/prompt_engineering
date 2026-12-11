@@ -1,0 +1,88 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 06 OF 12
+EXCEL  /  Merchant acquiring settlement reconciliation
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Copy each Ref / USD block separately into cell A1 on sheets Ledger and Bank. Preserve repeated references and negative signs.
+B. Format each as a table with headers and give it the same name as its sheet. Use a copy of the workbook.
+C. Give Copilot the rules below. Filter both sheets by reference to audit a sample of its exceptions.
+
+====================== BEGIN SOURCE ======================
+Card acquiring settlement | Batch ACQ-1211 | USD
+The ledger is the payment processor’s settlement export. Bank is the clearing account extract. Negative amounts are reversals. Match by Ref only. Quarantine an entire reference if it repeats on either side. Never net duplicates, match by amount or auto-post adjustments. Signed variance = Ledger minus Bank. Report raw batch totals separately.
+
+LEDGER
+Ref	USD
+S101	850
+S102	1240
+S103	560
+S104	-80
+S105	975
+S106	1500
+S107	300
+S108	425
+S109	760
+S110	590
+S111	-125
+S112	670
+S113	1000
+S114	245
+S115	1800
+S116	360
+S117	540
+S118	640
+S119	920
+S120	215
+S107	300
+
+BANK
+Ref	USD
+S101	850
+S102	1230
+S103	560
+S104	-80
+S106	1500
+S107	300
+S108	425
+S109	765
+S110	590
+S111	-120
+S112	670
+S113	1000
+S114	245
+S115	1800
+S117	540
+S118	640
+S119	920
+S120	215
+S114	245
+S121	310
+S122	90
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. EXPLORE
+Profile each extract. Show row count, distinct references, negative items and raw signed totals. Do not remove rows.
+
+2. RECONCILE
+Flag duplicate keys on either side before any lookup. Then classify every distinct reference once as exact, amount mismatch, ledger only, bank only or quarantined. Report counts and list exceptions with both values.
+
+3. ARITHMETIC
+For unique matched keys show signed variance and sum of absolute differences. Bridge the raw batch difference using unmatched and quarantined amounts. Explain why net zero may conceal mismatches.
+
+4. EXCEL METHOD
+Give reusable COUNTIF, IF and XLOOKUP formulas with duplicate checks on both tables. Include a reverse check for bank-only records. Explain why a first-match lookup is insufficient.
+
+5. EXCEPTION TRACKER
+Create a review table with reference, category, evidence, proposed investigation step and owner. Mark owners unassigned unless stated. Do not infer fraud or propose posting entries automatically.
+
+6. ESCALATION
+Draft an internal settlement control email under 120 words. Distinguish the unique matched variance from the raw batch difference. Ask for verification without assigning fault.

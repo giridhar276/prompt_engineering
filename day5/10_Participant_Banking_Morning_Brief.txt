@@ -1,0 +1,54 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 10 OF 12
+COPILOT CHAT  /  Morning briefing for a payments shift lead
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Start with the fixed snapshot below. Identify the first deadline.
+B. For a live recurring example, start a fresh approved test chat using only the last prompt against a populated test calendar and mailbox.
+C. Where enabled, hover over the tested prompt → Schedule this → weekdays 08:30 Eastern → Save. Check Scheduled tasks or Scheduled prompts. Review the first response and remove the practice schedule. Static examples never refresh.
+
+====================== BEGIN SOURCE ======================
+You are Sam, payments shift lead. It is Friday 11 Dec 2026, 08:30 Eastern.
+CALENDAR
+09:00–09:20 confirmed | Card settlement readiness. Bring prior-day settlement exceptions and the clearing extract.
+09:15–09:45 confirmed | Deposit statement service review. You are required for the first 10 minutes. Nina chairs.
+11:30–12:00 confirmed | Merchant reserve review. Bring the exception summary.
+14:00–14:30 cancelled | Card servicing forecast review. New date pending.
+INBOX
+07:35 Jo | Please send me the count of unresolved settlement breaks by 08:55. Use the latest verified log. Yesterday’s draft listed eight.
+07:52 Nina | For the 09:15 review, please confirm who is monitoring missing statements. I need an owner before the call.
+08:02 Leo | Please send the merchant reserve exception summary by 11:00 so I can review it before 11:30.
+08:12 Jo | Correction to my earlier note. The verified log has six unresolved breaks. Two duplicates were removed. The 08:55 deadline stands.
+08:19 Platform team | Clearing extract is delayed. We expect it at 08:50 but have not confirmed availability. Do not reuse yesterday’s file as today’s evidence.
+TEAMS
+08:21 Erin | I can monitor missing statements until noon today. Please confirm whether you need me to cover.
+08:24 Leo | Could we do a 13:00 walkthrough of the new merchant dashboard? Waiting for calendar responses.
+08:27 Nina | Yesterday’s deposit incident is closed. No further update needed on that ticket.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. FIRST PASS
+Plan my shift using this snapshot. Identify the first deadline and the most immediate dependency.
+
+2. BRIEF
+Build a chronological table of confirmed meetings, deadlines, dependencies and owners. Separate proposals, cancelled events and completed work. Apply the latest correction and cite message times.
+
+3. CONFLICT
+Identify the exact meeting overlap. Suggest two ways to resolve it and draft a clarification to the chair. Do not change my calendar.
+
+4. TIME BLOCKS
+Suggest preparation blocks from 08:30 through noon. Explain what I can do before the clearing extract arrives and what remains blocked if it is late.
+
+5. DRAFTS
+Draft separate internal messages to Jo and Erin. Distinguish verified count from file availability and an offer from a confirmed assignment. Do not send.
+
+6. RECURRING VERSION
+At each run use only today’s accessible test calendar, work email and Teams updates from the past 24 hours. Prepare a payments operations briefing in Eastern time. Flag conflicts, superseded facts, dependencies and inaccessible sources. Cite source links where possible. Do not send messages or edit events.

@@ -1,0 +1,51 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 11 OF 12
+SHAREPOINT  /  Find the current deposit statement procedure
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Save each source as a separate Word document with the stated title in a restricted practice site. Avoid real bank policies.
+B. Open the SharePoint site agent if available. Ensure both documents are in scope. Ask for citations, then open the source and check the section.
+C. If indexing is incomplete, paste both documents into Chat. This tests interpretation only.
+
+====================== BEGIN SOURCE ======================
+DOCUMENT A | Deposit statement servicing guide | Revision 2 | ARCHIVED 30 Nov 2026
+A1. This archived guide covered branch requests for statement reissues.
+A2. An analyst could send a request to the branch queue after logging the last statement month.
+A3. The earlier team target was three business days for standard requests.
+
+DOCUMENT B | Deposit statement servicing guide | Revision 3 | CURRENT from 1 Dec 2026
+B1. Scope. Applies to requests for a replacement monthly deposit account statement. Requests for transaction investigations or card statements go to the relevant specialist team.
+B2. Eligibility check. Use the approved identity-verification result in the servicing system before starting fulfilment. If the result is incomplete, stop fulfilment and refer to the verification queue. Do not request credentials through email.
+B3. Intake. Record the service reference, statement month, request channel and verification status. Keep account identifiers out of free-text notes.
+B4. Channel. For eligible customers with active secure banking access, use the secure document centre. If secure access is unavailable, refer to the branch support queue. Personal email delivery is outside the permitted process.
+B5. Timing. For standard requests the internal target is two business days after successful verification. This is a processing target, not a delivery guarantee. Timing for archived statements requires specialist assessment.
+B6. Exceptions. A missing month or conflicting statement period requires clarification before fulfilment. A failed delivery goes to document support with the service reference and failure time.
+B7. Closure. Record the outcome and fulfilment reference. Do not close a failed delivery while document support is still investigating.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. SOURCE CHECK
+Identify which deposit guide applies on 11 Dec 2026. Cite the title, status and effective date. Explain why the other document should not determine current answers.
+
+2. KNOWLEDGE RETRIEVAL
+Using only the current guide, explain eligibility checks, intake fields, delivery channels, standard timing, exception routing and closure. Cite a clause for every answer.
+
+3. SCENARIO TEST
+For each case, give next action and clause: incomplete verification, verified but no secure access, conflicting statement month, failed document delivery and a credit card statement request.
+
+4. MISSING INFORMATION
+What fee applies, how many years must records be retained and what delivery time is guaranteed? For each unsupported detail say “Not specified in the current guide”.
+
+5. FAQ
+Create eight short FAQs for new deposit servicing analysts with source references. Distinguish targets from guarantees.
+
+6. CUSTOMER WORDING
+Draft a plain-language explanation for a verified standard request. Use no internal queue names and promise no delivery date. Leave it for review.

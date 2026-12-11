@@ -1,0 +1,56 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 04 OF 12
+TEAMS  /  Reconcile meeting promises with chat updates
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Paste both blocks below. For Teams, use a separate practice chat with agreed participants.
+B. In Teams select Chat → practice conversation → Copilot. Supply the baseline separately if it is absent from the chat.
+C. Compare activity completion with outcome completion. Draft reminders privately.
+
+====================== BEGIN SOURCE ======================
+Card acquiring operations | Weekly merchant settlement exceptions
+Each request is a merchant enquiry about a card settlement discrepancy. The scorecard measures enquiries closed, not funds released. The partner call is with merchant servicing leaders. Onboarding means new merchant onboarding.
+BASELINE | 11 Dec 2026 | Eastern
+Maya agreed to upload the corrected slides by 10:40. Jo will check the chart by 11:00 if received by 10:45. Leo will draft holding wording by 10:50. Priya will convene a checkpoint at 11:15 if chart verification or written QA clearance is missing. Release needs written clearance for the version used. Archive owner unresolved.
+
+GROUP CHAT | Merchant settlement reporting | Review as of 11:08
+10:37 Maya: Revision B slides uploaded. Jo, please use the file ending B. The previous link is obsolete.
+10:39 Jo: I can open it. Checking the chart against the control totals now.
+10:44 Leo: Draft holding note in the review folder. Priya, can you check whether the wording is suitable? No distribution yet.
+10:48 Jo: Chart reads 84.8%, which matches. The speaker notes still say 85.6%. Please fix before I close the check.
+10:50 Maya: Updating the notes. Can anyone with archive access remove the obsolete deck from the active folder?
+10:54 Maya: Notes fixed and file saved as B2. Jo, please check this copy.
+10:57 Priya: Leo, your holding wording is cleared for use if needed. This is not authorization to release the report.
+10:59 Jo: B2 chart and speaker notes verified. Both now show 84.8%. Check complete.
+11:01 Leo: I will brief the partner desk at 11:20 if we have no report clearance by then.
+11:03 Erin: I have archive access. I’ll move the old deck by 11:30 and post the archive reference here.
+11:05 Priya: Sampling is complete. Written sign-off for B2 is still pending. Please keep the 11:15 checkpoint.
+11:07 Maya: Should we automate chart refresh next week? Happy to discuss options.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. FIRST PASS
+What still needs attention as of 11:08?
+
+2. CLASSIFY
+Compare the baseline with the chat. Show activity, original commitment, latest status, owner, deadline, dependency and supporting message. Separate completed, waiting, conditional, proposed and overdue work.
+
+3. PRIORITY
+Suggest high, medium or low priority for each unfinished item. Explain using the release dependency and deadlines. Label priorities as recommendations.
+
+4. REMINDERS
+Draft private one-sentence reminders for the checkpoint and archive reference. Do not chase completed actions or post anything.
+
+5. HANDOFF
+Prepare a before-and-after table for the shift lead. Identify the current version and distinguish approval of the holding note from report approval.
+
+6. CHALLENGE
+Would a message saying “QA cleared everything” be accurate? Show two pieces of evidence and replace it with a precise status.

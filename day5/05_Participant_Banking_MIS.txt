@@ -1,0 +1,80 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 05 OF 12
+EXCEL  /  Daily bank servicing queue review
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Copy the tab-separated block from ID through Q036 into Excel A1. If needed, split columns using Tab. Blank DueHour cells must remain empty.
+B. Select A1:F37 → Insert → Table → My table has headers. Name the table Tracker. Save a copy to the test OneDrive and open Copilot.
+C. Include the business rules below in the first prompt. Filter the data independently before using any recommendations.
+
+====================== BEGIN SOURCE ======================
+Service centre snapshot | 11 Dec 2026, 10:00 Eastern
+All due times are whole hours today. A late item must be Open with a numeric DueHour below 10. Exactly 10 is due now. Blank means deadline unavailable. Priority is independent of lateness. Completion rate is completed divided by all rows in scope. No completion timestamps are available.
+ID	Team	CaseType	Status	DueHour	Priority
+Q001	Cards	Dispute evidence	Completed	9	Standard
+Q002	Deposits	Statement correction	Open	9	Priority
+Q003	Merchant	Settlement enquiry	Completed	11	Standard
+Q004	Cards	Card fee review	Open	10	Priority
+Q005	Deposits	Transfer trace	Completed	8	Standard
+Q006	Merchant	Reserve review	Open	11	Standard
+Q007	Cards	Dispute evidence	Open	12	Priority
+Q008	Deposits	Statement correction	Completed	11	Standard
+Q009	Merchant	Settlement enquiry	Completed	12	Priority
+Q010	Cards	Card fee review	Completed	8	Standard
+Q011	Deposits	Transfer trace	Open		Standard
+Q012	Merchant	Reserve review	Completed	10	Priority
+Q013	Cards	Dispute evidence	Open	8	Standard
+Q014	Deposits	Statement correction	Completed	12	Priority
+Q015	Merchant	Settlement enquiry	Completed	8	Standard
+Q016	Cards	Card fee review	Completed	9	Standard
+Q017	Deposits	Transfer trace	Open	10	Priority
+Q018	Merchant	Reserve review	Open	9	Standard
+Q019	Cards	Dispute evidence	Open	11	Priority
+Q020	Deposits	Statement correction	Completed	8	Standard
+Q021	Merchant	Settlement enquiry	Completed	9	Standard
+Q022	Cards	Card fee review	Open	12	Priority
+Q023	Deposits	Transfer trace	Completed	11	Standard
+Q024	Merchant	Reserve review	Completed	12	Priority
+Q025	Cards	Dispute evidence	Completed	8	Standard
+Q026	Deposits	Statement correction	Open	8	Standard
+Q027	Merchant	Settlement enquiry	Open	10	Priority
+Q028	Cards	Card fee review	Completed	11	Standard
+Q029	Deposits	Transfer trace	Completed	12	Priority
+Q030	Merchant	Reserve review	Completed	8	Standard
+Q031	Cards	Dispute evidence	Open	9	Standard
+Q032	Deposits	Statement correction	Open	11	Priority
+Q033	Merchant	Settlement enquiry	Open		Standard
+Q034	Cards	Card fee review	Completed	12	Priority
+Q035	Deposits	Transfer trace	Completed	8	Standard
+Q036	Merchant	Reserve review	Open	12	Standard
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. EXPLORE
+Explain this bank servicing dataset and identify possible data quality problems. Check for duplicate IDs, missing due hours and unexpected status values.
+
+2. MIS
+At 10:00 show total, completed, open, completion and open percentages, overdue open IDs, due-now IDs and missing deadlines. Exclude blanks from lateness. Reconcile the open buckets.
+
+3. FORMULAS
+Give Excel structured-reference formulas for all KPIs using Tracker. Use explicit nonblank checks. Explain the denominator and demonstrate a manual filter check.
+
+4. TEAM REVIEW
+Compare Cards, Deposits and Merchant on counts, completion and late open cases. Identify priority late items first. Avoid inferring staff performance from this snapshot.
+
+5. DASHBOARD
+On a separate worksheet in a test copy, propose or build a team completion bar chart, a breakdown of open cases and an exceptions table. Show units and totals. Preserve the source table.
+
+6. MANAGER EMAIL
+Write a 100-word shift update highlighting two actions and a data limitation. Explain whether the data supports a historical on-time completion rate.
+
+7. SENSITIVITY TEST
+Without changing records, move the cutoff to 11:00. Which IDs become late and how many open cases are now overdue?

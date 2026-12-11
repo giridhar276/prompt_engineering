@@ -1,0 +1,50 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 07 OF 12
+WORD  /  Document a card dispute evidence intake process
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Paste the analyst interview into Chat or a blank Word document.
+B. Use Word Copilot to draft a separate SOP. Review the proposed steps before inserting them.
+C. Save the working copy as Draft. Use the checklist against the practice cases.
+
+====================== BEGIN SOURCE ======================
+Process interview | Card servicing | Internal pilot notes | 10 December
+Operations lead: We receive a daily queue of card purchase disputes. This process covers evidence intake only. Another team decides the dispute outcome. The intake screen displays a case reference, merchant descriptor, transaction date, disputed amount and a link to the customer statement. Never copy card numbers into the tracker.
+Analyst: First I confirm that the case is in the correct queue. If the statement link is missing or unreadable, I set Evidence incomplete and record the missing item. We use the approved secure request channel. We never request attachments through personal email.
+Control lead: A matching merchant and amount alone does not show duplication. Check case reference and transaction reference together. If both match an existing case, place the new entry in Duplicate review. Do not delete a record or combine evidence yourself.
+Analyst: A currency discrepancy goes to Amount review even when the numeric amount matches. If several exceptions apply I log them all. We have not agreed which status takes precedence.
+QA reviewer: A complete package needs the required fields, readable evidence, no unresolved mismatch and a second-person check. The checker records initials and check time in the case tool. Only then may the analyst mark Ready for dispute review.
+Supervisor: At shift close report the number received, handed off and still held. Show unresolved exceptions by reason. We still need confirmation of the escalation contact, record retention period and target turnaround.
+Practice cases:
+D-41 has a broken statement link but all other fields match.
+D-42 shows USD 60 in the queue and CAD 60 in the statement.
+D-43 matches an existing case and transaction reference and has an unreadable statement.
+D-44 is complete but has no recorded checker initials or time.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. FIRST PASS
+Summarize this card dispute process in six steps for a new analyst.
+
+2. SOP
+Create a draft SOP with purpose, exclusions, roles, inputs, numbered steps, exception routing, evidence of checks and shift close controls. Cite the speaker for mandatory steps. Keep unknown policy details as questions.
+
+3. CHECKLIST
+Produce a daily checklist with checkboxes, action, pass condition, evidence and exception route. Include the independent review requirement.
+
+4. PRACTICE
+Apply the checklist to D-41 through D-44. Explain the next permitted step and missing evidence. Do not decide the disputes.
+
+5. ANALYST ONBOARDING
+Write a five-minute induction script with an example showing why matching amounts alone are insufficient. Then create ten multiple-choice questions, four choices each, with a short explanation of the correct choice for each question.
+
+6. GAP REVIEW
+List unresolved decisions for the process owner. Separate source requirements from improvement suggestions and do not invent regulatory deadlines.

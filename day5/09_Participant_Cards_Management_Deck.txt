@@ -1,0 +1,53 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 09 OF 12
+POWERPOINT  /  Weekly credit card servicing review
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Copy the source into Word as CardReview.docx. Save in the approved test location.
+B. In PowerPoint open a blank presentation, choose Copilot and attach the report. Review the proposed outline before generating slides.
+C. Alternatively use Chat to produce the storyboard. Verify chart labels and notes before showing the deck.
+
+====================== BEGIN SOURCE ======================
+Card servicing leadership review | Week ending 11 Dec 2026
+Audience: head of card servicing, dispute operations lead and workforce planner.
+Decision requested: authorize a two-week trial of an additional 45-minute evidence review session each afternoon. Capacity and cost have not been signed off.
+
+Each row follows cases received in that week through Friday close. It excludes prior-week inventory. Late is a subset of open. Counts are cases, not customers.
+Queue                    Received   Completed   Open   Late
+Dispute evidence             520         390    130     36
+Statement queries            380         342     38      8
+Payment allocation           300         258     42     10
+
+Previous comparable week: 1,100 received, 880 completed, 220 open and 44 late.
+Quality sample: 57 of 60 reviewed files passed this week. Prior week 49 of 50 passed. Sampling was targeted and is not representative of every file.
+Analyst note: An upload interruption was reported Tuesday. Its contribution to the late queue has not been established.
+Actions: Maya will review evidence aging on Monday. Leo will produce an indicative staffing plan by Tuesday. QA will propose a measurable trial success criterion before the trial begins.
+Management asked for clear denominators and one explicit decision. No revenue impact or savings estimate has been supplied.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. VALIDATE
+Check all row totals. Calculate current and prior completion rates, the change in percentage points, current late share of open work and the share of all late items from disputes.
+
+2. STORYBOARD
+Create a four-slide executive outline covering the decision, weekly performance, concentration of delays and next steps. Give one message per slide, one suggested visual and the exact figures supporting it.
+
+3. BUILD
+Create the four-slide management presentation using only these figures. Keep each slide to four bullets or fewer. Label case counts and percentages. Show the trial as proposed. Omit invented savings and unverified causes.
+
+4. SPEAKER NOTES
+Write speaker notes for a three-minute presentation. Explain how completion can improve while late work rises. End with a decision question.
+
+5. EXECUTIVE CHALLENGE
+Generate five difficult questions from a head of servicing and evidence-based answers. Flag what needs more data.
+
+6. FINAL CHECK
+Audit every figure against the report and identify any wording that implies the targeted QA sample represents the whole population.

@@ -1,0 +1,55 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 03 OF 12
+TEAMS  /  Turn a release meeting into minutes
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Use the transcript below directly in Chat or role-play it in a test meeting.
+B. With consent and permitted settings, use More → Record and transcribe → Start transcription. End the meeting and allow processing.
+C. Open the past meeting → Recap or meeting chat → Copilot. Actual timestamps may differ.
+
+====================== BEGIN SOURCE ======================
+Card acquiring operations | Weekly merchant settlement exceptions
+Each request is a merchant enquiry about a card settlement discrepancy. The scorecard measures enquiries closed, not funds released. The partner call is with merchant servicing leaders. Onboarding means new merchant onboarding.
+Merchant settlement report readiness | Friday 11 Dec 2026 | Eastern | 10:15–10:26
+Chair: Priya Shah, QA. Attendees: Maya Rao, reporting, Jo Ellis, controls, Leo Brooks, partner services.
+
+10:15 Priya: Our objective is to agree what can be released before the 13:00 partner call. The sample is still open. The hold remains until I send written sign-off for revision B.
+10:16 Maya: The revised figures are 1,272 completed out of 1,500. I replaced the summary, but the chart in the slide pack still points to revision A.
+10:17 Leo: Could we remove the chart and send the pack at noon? A table alone might be enough.
+10:18 Priya: Let’s keep the chart. We have time to correct it. We have not agreed a release time.
+10:19 Maya: I’ll update the chart by 10:45 and put the slide pack in the review folder. I will include revision B in the filename.
+10:20 Jo: I can compare the updated chart and the workbook by 11:00 if the refreshed slides arrive by 10:45. Otherwise I will flag the delay immediately.
+10:21 Leo: I will draft a short holding message by 10:50. I won’t distribute it until Priya clears the wording.
+10:22 Priya: Agreed. Please do not include the overnight import issue in the partner wording. Jo, could you also archive the superseded slide deck?
+10:23 Jo: I can check the figures, but I don’t have archive access. We need someone from records management for that.
+10:24 Maya: One correction to my timing. I can deliver the slides at 10:40. I’ll message Jo as soon as they are uploaded.
+10:25 Priya: Good. I’ll convene a checkpoint at 11:15 if the chart check or written clearance is missing. Nobody should treat that checkpoint as release approval.
+10:26 Leo: For next week could we add a rolling four-week chart? Priya: Put that on Monday’s agenda. We’ll decide then.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. FIRST PASS
+Summarize the meeting for an absent colleague.
+
+2. MINUTES
+Prepare formal minutes with objective, attendees, confirmed decisions, rejected proposals, unresolved questions and risks. Cite a timestamp for every decision.
+
+3. ACTION TRACKER
+Return a tab-separated tracker with ID, action, owner, latest due time, dependency, status and evidence. Apply explicit corrections. Distinguish a request from an accepted assignment.
+
+4. FOLLOW-UP EMAIL
+Draft a 120-word internal follow-up email listing deadlines in time order. Ask for an archive owner without assigning one. Do not send.
+
+5. MANAGEMENT BRIEF
+Give the director five bullets covering readiness, remaining controls and escalation. Preserve conditional language.
+
+6. CHALLENGE
+Which times changed, which actions are conditional and which proposals still need decisions? Support each with transcript evidence.

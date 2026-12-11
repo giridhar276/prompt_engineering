@@ -1,0 +1,60 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 02 OF 12
+OUTLOOK  /  Respond to an urgent partner escalation
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. For Chat, paste the entire thread once. Retain the dates and sender lines.
+B. For Outlook, have consenting participants exchange the messages in a test mailbox using Reply All under the same subject. A text file alone does not create an Outlook conversation.
+C. Open the conversation. Choose Reply All → Copilot → Draft with Copilot if available. Review recipients and discard the exercise draft.
+
+====================== BEGIN SOURCE ======================
+Subject: RE: Merchant statement files | Missing downloads | Incident OP-417
+Thursday 10 Dec 2026 | Eastern time
+
+08:05 | Dana Kim, Relationship Manager → Service Operations
+Good morning,
+Four merchant support desks report that yesterday’s statements are missing from the portal. Their local teams are answering calls without a clear update. They would like a firm restoration time before their 11:00 stand-up. Can we tell them everything will be available by 10:30? Please send me wording I can reuse.
+Dana
+
+08:26 | Ravi Patel, Platform Support → Internal incident group
+The overnight generation job finished. We see 38 statement files awaiting publication across four desks. The current evidence concerns portal visibility only. We have not completed a payment impact review. Please avoid saying payments are unaffected. The cause is still under investigation.
+
+08:47 | Nina Cole, Service Manager → Internal incident group
+Please keep the incident reference, merchant counts and technical details inside the incident group. Dana is authorized to share a plain-language service update with the desks after I review it. No direct distribution from Operations. I will own the next internal update at 10:15 even if recovery is incomplete.
+
+09:12 | Ravi Patel → Internal incident group
+A controlled retry made 29 of the 38 files visible. Nine still need validation. That is a count of files, not merchants. I will post the validation results by 10:00. Please do not ask users to resubmit statement requests while we are checking.
+
+09:23 | Dana Kim → Internal incident group
+Thanks. One desk has asked whether we will reimburse additional support costs. I have made no commitment. Can you send the internal position and a separate customer-facing paragraph for Nina to review?
+
+09:31 | Nina Cole → Internal incident group
+Please acknowledge the inconvenience and confirm we are checking availability. Do not promise reimbursement, provide a restoration estimate or speculate about cause. Please route cost questions to me for assessment. The service update may ask users to avoid duplicate requests. I will confirm the timing of the next external update separately.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. FIRST PASS
+Draft an internal reply to Dana summarizing the latest position. Do not send it.
+
+2. INTERNAL VERSION
+Write a reply from Service Operations to Dana and Nina, under 120 words. Include verified scope, remaining work, two owners and checkpoints, the cost enquiry and what remains unconfirmed. Separate the internal note from anything that could be forwarded.
+
+3. EXTERNAL VERSION
+Create a separate draft for Nina’s review, suitable for the four desks. Use no internal references, counts or system details. Acknowledge the inconvenience, state the action underway and give one practical instruction. Do not promise timing, reimbursement or payment impact.
+
+4. TONE
+Rewrite only the external paragraph in two empathetic sentences under 55 words. Keep all restrictions.
+
+5. REVIEW
+Audit both drafts against Nina’s instructions. For each potential disclosure or unsupported promise, give the exact wording and a corrected alternative. Redraft if necessary.
+
+6. AUDIENCE CHANGE
+Write a 35-word update for the internal director. Include the unresolved risk and next internal checkpoint.

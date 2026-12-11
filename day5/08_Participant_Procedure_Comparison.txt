@@ -1,0 +1,55 @@
+﻿MICROSOFT 365 COPILOT   |   TASK 08 OF 12
+WORD  /  Compare merchant bank-account change controls
+==============================================================
+
+GET STARTED
+1. Open a new Copilot chat and paste the material between BEGIN SOURCE
+   and END SOURCE with the first prompt, or use the app steps below.
+2. Run each follow-up prompt in the same conversation.
+3. Check the response against the source. Use only test accounts and
+   keep messages and changes in draft unless running a controlled test.
+
+APP WALKTHROUGH
+A. Paste both labeled versions in Chat or save each as a separate Word document. Keep revision labels.
+B. Ask Copilot to compare. In desktop Word use Review → Compare → Compare, original V1 and revised V2.
+C. Inspect all sections, including any deleted clause. No effective date is supplied for V2.
+
+====================== BEGIN SOURCE ======================
+Merchant settlement account amendments | Control procedure
+V1 | Current baseline
+1. Scope. Applies to merchant requests to change the bank account used for settlement.
+2. Intake. Accept the request through the merchant portal or the shared servicing mailbox. Record the merchant reference and channel.
+3. Verification. Call the registered contact using the number already held in the merchant master record. Record the call outcome.
+4. Approval. A servicing team lead must approve the change before activation.
+5. Cutoff. Requests verified by 15:00 Eastern may enter the same-day review queue. Same-day activation is not guaranteed.
+6. Evidence. Save the request and approval reference in the case tool.
+7. Local tracking. Copy the case reference into the branch spreadsheet each Friday.
+8. Failed verification. Keep the existing settlement account unchanged and escalate to the control desk.
+
+V2 | Proposed for review | Effective date pending
+1. Scope. Applies to merchant requests to change the bank account used for settlement.
+2. Intake. Accept requests only through the merchant portal. Direct mailbox enquiries to the portal. Record the merchant reference and channel.
+3. Verification. Call the registered contact using the number already held in the merchant master record. Record the call outcome, timestamp and analyst ID.
+4. Approval. A servicing team lead and an independent payment control reviewer must both approve the change before activation.
+5. Cutoff. Requests verified by 14:00 Eastern may enter the same-day review queue. Same-day activation is not guaranteed.
+6. Evidence. Save the request, both approval references and callback record in the case tool.
+8. Failed verification. Keep the existing settlement account unchanged and escalate to the control desk.
+9. Daily monitoring. The shift lead must reconcile activated changes to the approval log at shift close and refer unmatched entries to the control desk.
+======================= END SOURCE =======================
+
+PROMPTS • COPY ONE AT A TIME
+
+1. COMPARE
+Compare the procedures clause by clause. Show original and proposed wording, change type and likely operational effect. Include unchanged and removed clauses. Do not treat the proposal as active.
+
+2. DECISION TEST
+A merchant emails a request at 13:15 and completes verification at 14:30 Eastern. Compare channel eligibility and cutoff implications under each version. Explain why activation cannot be promised.
+
+3. IMPACT
+Create a change assessment for people, workflows, evidence, test and monitoring. Label implementation suggestions separately from documented obligations.
+
+4. COMMUNICATION
+Write a 120-word internal readiness notice stating that the effective date is pending. Identify what would change, what stays the same and who needs training.
+
+5. QUALITY CHECK
+Which instruction disappeared? Does its removal authorize deletion of old records? Identify questions that must go to the procedure owner.
